@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Story — Bacanas</title>
+<meta name="description" content="Bacanas is a family business run by Betsabe, born in Rosario, Argentina, now making her family's chimichurri in small batches in Hertfordshire.">
+<link rel="icon" type="image/png" href="assets/mark-ink.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="annbar">
+  <span>Specialty food &amp; delicacies</span>
+  <span>Great Taste 2021</span>
+  <span>Free UK delivery over £30</span>
+</div>
+
+<nav class="nav" aria-label="Main">
+  <a href="index.html" class="brand">
+    <img src="assets/mark-cream.png" alt="" style="height:34px; width:34px;">
+    <span class="brand-rule"></span>
+    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px; width:auto;">
+  </a>
+  <div class="navlinks navlink">
+    <a class="u" href="shop.html">Shop</a>
+    <a class="u" href="story.html">Our Story</a>
+    <a class="u" href="index.html#sourcing">Sourcing</a>
+    <a class="u" href="recipes.html">Recipes</a>
+    <a class="u" href="wholesale.html">Wholesale</a>
+  </div>
+  <div style="display:flex; align-items:center; gap:22px;">
+    <button type="button" class="nav-basket navlink" data-basket-count onclick="openBasket()">Basket (0)</button>
+    <button type="button" class="nav-burger navlink" aria-label="Open menu" onclick="toggleMenu(true)">Menu</button>
+  </div>
+</nav>
+
+<div class="menu-drawer" id="menu-drawer">
+  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px;">
+    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px;">
+    <button type="button" class="nav-burger navlink" style="display:block;" onclick="toggleMenu(false)">Close</button>
+  </div>
+  <a href="shop.html">Shop</a>
+  <a href="story.html">Our Story</a>
+  <a href="index.html#sourcing">Sourcing</a>
+  <a href="recipes.html">Recipes</a>
+  <a href="wholesale.html">Wholesale</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<header class="railed" style="border-bottom:2px solid var(--cream);">
+  <div class="rail rail-center" style="padding:0;">
+    <span class="vertical-label">Our story</span>
+  </div>
+  <div class="padded-past-rail" style="padding:84px 40px 64px 100px;">
+    <div class="eyebrow" style="margin-bottom:26px;">Rosario, Argentina → Hertfordshire, England</div>
+    <h1 class="display" style="font-size:clamp(38px, 5vw, 64px); max-width:22ch;">Food was never just food.</h1>
+  </div>
+</header>
+
+<section class="cols-2" style="grid-template-columns:7fr 5fr; border-bottom:2px solid var(--cream);">
+  <div style="padding:72px 48px 72px 100px;" class="padded-past-rail railed">
+    <div class="rail" style="padding:22px 0 26px;">
+      <img src="assets/mark-cream.png" alt="" style="width:26px; height:26px; opacity:0.85;">
+      <span class="vertical-label">Familia Bacanas</span>
+    </div>
+    <div class="prose">
+      <p style="font-weight:800; font-size:26px; line-height:1.3; letter-spacing:-0.02em; margin-bottom:28px;">"Growing up in Rosario, chimichurri was always on the table. Sunday was the asado, and the asado was the family."</p>
+      <p class="body-copy" style="color:var(--n300);">Bacanas is a small family business run by Betsabe, an Argentinian mum living in Hertfordshire. When she moved to the UK she couldn't find a chimichurri that tasted like home — the jars on the shelves were approximations, made far from the tradition they borrowed. So she made her own, the way her family always had.</p>
+      <p class="body-copy" style="color:var(--n300);">Every jar follows the family recipe. The herbs are cut by hand. The salt comes from Patagonia, harvested at the edge of the Atlantic. The garlic is grown on the Isle of Wight and cured properly. Nothing is an afterthought — every element on the plate is a priority.</p>
+      <p class="body-copy" style="color:var(--n300);">In 2021 the original recipe won a Great Taste star, judged blind by chefs, buyers and food writers. It is the same jar you buy today: made in small batches, with nothing artificial, by the person whose name is on it.</p>
+      <p class="body-copy" style="color:var(--n300);">Not South American-inspired. Argentine.</p>
+    </div>
+    <div style="display:grid; grid-template-columns:42px 1fr; gap:0 16px; align-items:center; margin-top:44px; border-top:2px solid var(--n800); padding-top:32px;">
+      <img src="assets/mark-cream.png" alt="" style="width:42px; height:42px; grid-row:span 2;">
+      <div style="font-weight:800; font-size:19px;">Betsabe &amp; Valentina</div>
+      <div style="font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:var(--n500); margin-top:4px;">Founders · Familia Bacanas</div>
+    </div>
+  </div>
+  <div style="border-left:2px solid var(--cream); display:flex; flex-direction:column;">
+    <div style="position:relative; flex:1; min-height:340px; background:var(--n900);">
+      <div style="position:absolute; inset:28px; border:2px solid var(--n700);"></div>
+      <div style="position:absolute; left:40px; bottom:40px; font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--n500);">Portrait of Betsabe — to shoot</div>
+    </div>
+    <div style="position:relative; flex:1; min-height:340px; background:var(--n900); border-top:2px solid var(--cream);">
+      <div style="position:absolute; inset:28px; border:2px solid var(--n700);"></div>
+      <div style="position:absolute; left:40px; bottom:40px; font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--n500);">Rosario family photograph — if one exists</div>
+    </div>
+  </div>
+</section>
+
+<section class="ground-cream on-cream" style="padding:64px 40px; border-bottom:2px solid var(--ink);">
+  <div class="cols-2" style="gap:48px; align-items:center;">
+    <div>
+      <h2 style="font-size:30px; letter-spacing:-0.03em; margin-bottom:12px;">Taste what she means</h2>
+      <p style="font-size:14px; line-height:1.75; color:var(--n700); max-width:46ch;">The original recipe, the hot one, and the escabeche that belongs on every picada board.</p>
+    </div>
+    <div style="display:flex; gap:12px; flex-wrap:wrap;">
+      <a href="shop.html" class="btn btn-ink">Shop the sauces</a>
+      <a href="recipes.html" class="btn" style="border:2px solid var(--n400); color:var(--ink);">See the recipes</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div>
+    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:22px; width:auto; margin-bottom:18px;">
+    <p style="font-size:13px; line-height:1.75; color:var(--n500); max-width:30ch;">Specialty food and delicacies. Born in Argentina, made in the UK. Hertfordshire, England.</p>
+  </div>
+  <div class="footer-col">
+    <div class="footer-h">Shop</div>
+    <a class="u" href="product-chimi-churri.html">Chimi Churri</a>
+    <a class="u" href="product-chilli-churri.html">Chilli Churri</a>
+    <a class="u" href="product-aubergines-escabeche.html">Escabeche</a>
+    <a class="u" href="product-gift-box.html">Gift box</a>
+    <a class="u" href="boutique.html">Boutique</a>
+  </div>
+  <div class="footer-col">
+    <div class="footer-h">Bacanas</div>
+    <a class="u" href="story.html">Our story</a>
+    <a class="u" href="recipes.html">Recipes</a>
+    <a class="u" href="wholesale.html">Wholesale</a>
+    <a class="u" href="contact.html">Contact</a>
+  </div>
+  <div class="footer-col">
+    <div class="footer-h">Follow</div>
+    <a class="u" href="https://www.instagram.com/bacanasuk" rel="noopener">Instagram</a>
+    <a class="u" href="https://www.facebook.com/bacanasuk" rel="noopener">Facebook</a>
+    <a class="u" href="contact.html">WhatsApp</a>
+  </div>
+</footer>
+
+<!-- Basket drawer -->
+<div class="drawer-backdrop" id="drawer-backdrop" onclick="closeBasket()"></div>
+<aside class="drawer" id="basket-drawer" aria-label="Basket">
+  <div class="drawer-head">
+    <span class="navlink" data-basket-count>Basket (0)</span>
+    <button type="button" class="nav-basket navlink" onclick="closeBasket()">Close</button>
+  </div>
+  <div class="drawer-body" id="drawer-lines"></div>
+  <div class="drawer-foot" id="drawer-foot"></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/site.js"></script>
+</body>
+</html>

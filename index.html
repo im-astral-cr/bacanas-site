@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bacanas — Argentine chimichurri, as it's meant to taste</title>
+<meta name="description" content="Family-recipe Argentine chimichurri made in small batches in Hertfordshire by Betsabe, born in Rosario. Patagonian sea salt, Isle of Wight garlic, Great Taste 2021.">
+<link rel="icon" type="image/png" href="assets/mark-ink.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<div class="annbar">
+  <span>Specialty food &amp; delicacies</span>
+  <span>Great Taste 2021</span>
+  <span>Free UK delivery over £30</span>
+</div>
+
+<nav class="nav" aria-label="Main">
+  <a href="index.html" class="brand">
+    <img src="assets/mark-cream.png" alt="" style="height:34px; width:34px;">
+    <span class="brand-rule"></span>
+    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px; width:auto;">
+  </a>
+  <div class="navlinks navlink">
+    <a class="u" href="shop.html">Shop</a>
+    <a class="u" href="story.html">Our Story</a>
+    <a class="u" href="index.html#sourcing">Sourcing</a>
+    <a class="u" href="recipes.html">Recipes</a>
+    <a class="u" href="wholesale.html">Wholesale</a>
+  </div>
+  <div style="display:flex; align-items:center; gap:22px;">
+    <button type="button" class="nav-basket navlink" data-basket-count onclick="openBasket()">Basket (0)</button>
+    <button type="button" class="nav-burger navlink" aria-label="Open menu" onclick="toggleMenu(true)">Menu</button>
+  </div>
+</nav>
+
+<div class="menu-drawer" id="menu-drawer">
+  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px;">
+    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px;">
+    <button type="button" class="nav-burger navlink" style="display:block;" onclick="toggleMenu(false)">Close</button>
+  </div>
+  <a href="shop.html">Shop</a>
+  <a href="story.html">Our Story</a>
+  <a href="index.html#sourcing">Sourcing</a>
+  <a href="recipes.html">Recipes</a>
+  <a href="wholesale.html">Wholesale</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- Hero -->
+<header class="railed" style="overflow:hidden; border-bottom:2px solid var(--cream);">
+  <div class="rail">
+    <img src="assets/mark-cream.png" alt="" style="width:26px; height:26px; opacity:0.85;">
+    <span class="vertical-label">Born in Argentina · Made in UK</span>
+  </div>
+  <div style="display:grid; grid-template-columns:1fr 34%;" class="hero-upper">
+    <div class="padded-past-rail" style="padding:40px 40px 30px 100px; display:flex; flex-direction:column; justify-content:space-between; gap:24px;">
+      <div class="eyebrow">Est. Rosario, Argentina · Made in Hertfordshire</div>
+      <h1 style="font-size:clamp(44px, 7.3vw, 116px); line-height:0.82; letter-spacing:-0.045em; white-space:nowrap;">CHIMICHURRI</h1>
+    </div>
+    <div class="hero-photo" style="border-left:2px solid var(--cream); overflow:hidden;">
+      <img src="assets/jar-chillichurri.jpg" alt="Chilli Churri jar on slate" style="width:100%; height:400px; object-fit:cover; object-position:90% 50%;">
+    </div>
+  </div>
+  <div class="hero-lower padded-past-rail" style="border-top:2px solid var(--cream); display:grid; grid-template-columns:1.1fr 1.2fr 0.8fr; margin-left:58px;">
+    <div style="padding:34px 34px 44px; border-right:2px solid var(--n800);">
+      <p class="statement">as it's meant<br>to taste.</p>
+    </div>
+    <div style="padding:34px 34px 44px; border-right:2px solid var(--n800);">
+      <p class="lead" style="color:var(--n300);">A family recipe from Betsabe's Sunday asados in Argentina, made here in small batches with Patagonian sea salt, Isle of Wight garlic and nothing artificial.</p>
+    </div>
+    <div style="padding:34px 34px 44px; display:flex; flex-direction:column; gap:10px; align-items:stretch;">
+      <a href="shop.html" class="btn btn-cream">Shop the sauces</a>
+      <a href="story.html" class="btn btn-outline">Meet Betsabe</a>
+    </div>
+  </div>
+</header>
+
+<!-- Marquee -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Familia · Asado · Chimichurri &nbsp;—&nbsp; Patagonian sea salt &nbsp;—&nbsp; Isle of Wight garlic &nbsp;—&nbsp; Great Taste 2021 &nbsp;—&nbsp; Not South American-inspired. Argentine. &nbsp;—&nbsp;</span>
+    <span>Familia · Asado · Chimichurri &nbsp;—&nbsp; Patagonian sea salt &nbsp;—&nbsp; Isle of Wight garlic &nbsp;—&nbsp; Great Taste 2021 &nbsp;—&nbsp; Not South American-inspired. Argentine. &nbsp;—&nbsp;</span>
+  </div>
+</div>
+
+<!-- The sauces — a ledger, not a card grid -->
+<section id="sauces" class="ground-cream on-cream">
+  <div class="ledger-head">
+    <h2 class="kicker">The sauces</h2>
+    <a class="u navlink" href="shop.html">All products →</a>
+  </div>
+  <div class="ledger">
+
+    <div class="ledger-row">
+      <div class="ledger-index">01</div>
+      <div class="ledger-thumb"><a href="product-chimi-churri.html"><img src="assets/jar-chimichurri.jpg" alt="Chimi Churri jar on slate"></a></div>
+      <div class="ledger-main">
+        <h3 class="ledger-title"><a href="product-chimi-churri.html">Chimi Churri</a></h3>
+        <p class="ledger-desc">The original family recipe. Parsley, oregano, garlic, chilli, Patagonian salt. The one with the Great Taste star.</p>
+      </div>
+      <div class="ledger-spec">190ml · medium<br>Great Taste 2021</div>
+      <div class="ledger-price">£6.95</div>
+      <div class="ledger-cta"><button type="button" class="btn btn-ink btn-row" onclick="addToBasket('chimi-churri')">Add to basket</button></div>
+    </div>
+
+    <div class="ledger-row">
+      <div class="ledger-index">02</div>
+      <div class="ledger-thumb"><a href="product-chilli-churri.html"><img src="assets/jar-chillichurri.jpg" alt="Chilli Churri jar on slate"></a></div>
+      <div class="ledger-main">
+        <h3 class="ledger-title"><a href="product-chilli-churri.html">Chilli Churri</a></h3>
+        <p class="ledger-desc">The same recipe with the heat turned up. For steak, eggs and anything off the grill.</p>
+      </div>
+      <div class="ledger-spec">190ml · hot<br>Argentine hot sauce</div>
+      <div class="ledger-price">£6.95</div>
+      <div class="ledger-cta"><button type="button" class="btn btn-ink btn-row" onclick="addToBasket('chilli-churri')">Add to basket</button></div>
+    </div>
+
+    <div class="ledger-row">
+      <div class="ledger-index">03</div>
+      <div class="ledger-thumb"><a href="product-aubergines-escabeche.html"><img src="assets/jar-aubergines.png" alt="Aubergines Escabeche jar"></a></div>
+      <div class="ledger-main">
+        <h3 class="ledger-title"><a href="product-aubergines-escabeche.html">Aubergines Escabeche</a></h3>
+        <p class="ledger-desc">Slow-marinated aubergines, ready to serve. A picada staple.</p>
+      </div>
+      <div class="ledger-spec">Delicatessen<br>Ready to serve</div>
+      <div class="ledger-price">£5.50</div>
+      <div class="ledger-cta"><button type="button" class="btn btn-ink btn-row" onclick="addToBasket('aubergines-escabeche')">Add to basket</button></div>
+    </div>
+
+    <div class="ledger-row">
+      <div class="ledger-index">04</div>
+      <div class="ledger-thumb"><a href="product-gift-box.html"><img src="assets/jar-pair.jpg" alt="Chimi and Chilli gift box — both jars on slate"></a></div>
+      <div class="ledger-main">
+        <h3 class="ledger-title"><a href="product-gift-box.html">Chimi + Chilli Gift Box</a></h3>
+        <p class="ledger-desc">Both sauces, boxed. The present for the person who cooks over fire.</p>
+      </div>
+      <div class="ledger-spec">Two jars · 190ml<br>Gift boxed</div>
+      <div class="ledger-price">£19.95</div>
+      <div class="ledger-cta"><button type="button" class="btn btn-ink btn-row" onclick="addToBasket('gift-box')">Add to basket</button></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Full-bleed photograph -->
+<figure style="border-bottom:2px solid var(--cream);">
+  <img class="grayscale" src="assets/jar-pair.jpg" alt="Both jars with garlic, parsley, Patagonian salt and chilli flakes on slate" style="width:100%; height:440px; object-fit:cover; object-position:50% 58%;">
+  <figcaption style="padding:16px 40px; font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--n500); border-top:2px solid var(--n800);">Six ingredients. Two of them named on the label.</figcaption>
+</figure>
+
+<!-- The founder -->
+<section id="story" class="cols-2" style="grid-template-columns:7fr 5fr; border-bottom:2px solid var(--cream);">
+  <div class="railed padded-past-rail" style="padding:84px 48px 76px 100px;">
+    <div class="rail rail-center" style="padding:0;">
+      <span class="vertical-label">The founder</span>
+    </div>
+    <p style="font-weight:800; font-size:33px; line-height:1.24; letter-spacing:-0.025em; margin:0 0 36px; max-width:34ch;">"Growing up in Rosario, food was never just food. Chimichurri was always on the table. When I moved to the UK I couldn't find one that tasted like home, so I made it."</p>
+    <div class="cols-2" style="gap:36px; border-top:2px solid var(--n800); padding-top:28px;">
+      <p class="body-copy" style="color:var(--n300);">Bacanas is a small family business run by Betsabe, an Argentinian mum in Hertfordshire. Every jar follows her family's traditional recipe, made in small batches.</p>
+      <p class="body-copy" style="color:var(--n300);">Nothing is an afterthought — every element on the plate is a priority. Not South American-inspired. Argentine.</p>
+    </div>
+    <div style="display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin-top:44px; flex-wrap:wrap;">
+      <div style="display:grid; grid-template-columns:42px 1fr; gap:0 16px; align-items:center;">
+        <img src="assets/mark-cream.png" alt="" style="width:42px; height:42px; grid-row:span 2;">
+        <div style="font-weight:800; font-size:19px;">Betsabe &amp; Valentina</div>
+        <div style="font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:var(--n500); margin-top:4px;">Founders · Familia Bacanas</div>
+      </div>
+      <a class="u navlink" href="story.html" style="border-bottom:2px solid var(--cream); padding-bottom:4px;">Read our story</a>
+    </div>
+  </div>
+  <div style="border-left:2px solid var(--cream); position:relative; min-height:560px;">
+    <!-- Placeholder until the Betsabe portrait is shot — keep visibly labelled -->
+    <div style="position:absolute; inset:0; display:flex; flex-direction:column; justify-content:flex-end; padding:28px; background:var(--n900);">
+      <div style="position:absolute; inset:28px; border:2px solid var(--n700);"></div>
+      <div style="position:relative; font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--n500); padding:0 12px 12px;">Portrait of Betsabe — to shoot<br>Full height, hands or jar in frame</div>
+    </div>
+  </div>
+</section>
+
+<!-- Sourcing -->
+<section id="sourcing" class="ground-cream on-cream">
+  <div style="padding:60px 40px 24px;">
+    <h2 class="kicker" style="margin-bottom:20px;">Sourcing</h2>
+    <p class="display" style="max-width:26ch;">Zero compromise, from the ground up.</p>
+  </div>
+  <div class="cols-3" style="border-top:2px solid var(--ink);">
+    <div style="padding:36px 32px 44px; border-right:2px solid var(--n300);">
+      <div style="height:150px; display:flex; align-items:center; margin-bottom:24px;"><img src="assets/patagonian-salt.jpg" alt="Patagonian sea salt" style="height:130px; width:auto;"></div>
+      <div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:10px;">Patagonia, Argentina</div>
+      <h3 style="font-size:22px; margin:0 0 8px; letter-spacing:-0.02em;">Sea salt</h3>
+      <p style="font-size:14px; line-height:1.7; color:var(--n700);">Harvested at the edge of the Atlantic. It seasons without sharpness, so the herbs stay in front.</p>
+    </div>
+    <div style="padding:36px 32px 44px; border-right:2px solid var(--n300);">
+      <div class="ph-frame ph-frame-cream" style="height:150px; margin-bottom:24px;">Photograph to shoot</div>
+      <div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:10px;">Isle of Wight, England</div>
+      <h3 style="font-size:22px; margin:0 0 8px; letter-spacing:-0.02em;">Garlic</h3>
+      <p style="font-size:14px; line-height:1.7; color:var(--n700);">British-grown, cured properly, cut by hand. The garlic is what separates a chimichurri from a marinade.</p>
+    </div>
+    <div style="padding:36px 32px 44px;">
+      <div style="height:150px; display:flex; align-items:center; margin-bottom:24px;"><img src="assets/great-taste.jpeg" alt="Great Taste 2021 one star" style="height:120px; width:auto;"></div>
+      <div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:10px;">Guild of Fine Food</div>
+      <h3 style="font-size:22px; margin:0 0 8px; letter-spacing:-0.02em;">Judged, not claimed</h3>
+      <p style="font-size:14px; line-height:1.7; color:var(--n700);">A Great Taste star in 2021 for the original recipe, blind-tasted by chefs, buyers and food writers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews — placeholders until real reviews are collected. Never ship invented reviews. -->
+<section class="cols-3" style="border-bottom:2px solid var(--cream);">
+  <div style="padding:48px 32px; border-right:2px solid var(--n800);">
+    <div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:20px;">Placeholder · collect at launch</div>
+    <p style="font-size:18px; line-height:1.5; margin:0 0 18px; color:var(--n200);">Customer quote about the taste — two lines is plenty.</p>
+    <div style="font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--n500);">Name, town</div>
+  </div>
+  <div style="padding:48px 32px; border-right:2px solid var(--n800);">
+    <div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:20px;">Placeholder · collect at launch</div>
+    <p style="font-size:18px; line-height:1.5; margin:0 0 18px; color:var(--n200);">Ideally one that mentions ordering it a second time.</p>
+    <div style="font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--n500);">Name, town</div>
+  </div>
+  <div style="padding:48px 32px;">
+    <div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:20px;">Placeholder · collect at launch</div>
+    <p style="font-size:18px; line-height:1.5; margin:0 0 18px; color:var(--n200);">A deli or caterer quote earns its place here.</p>
+    <div style="font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--n500);">Trade customer</div>
+  </div>
+</section>
+
+<!-- Find us / Trade -->
+<section class="cols-2" style="border-bottom:2px solid var(--cream);">
+  <div style="padding:68px 40px; border-right:2px solid var(--cream);">
+    <div class="micro" style="letter-spacing:0.24em; color:var(--n500); margin-bottom:30px;">Find us in person</div>
+    <div style="display:flex; flex-direction:column;">
+      <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; border-bottom:2px solid var(--n800); padding:0 0 14px;">
+        <span style="font-weight:800; font-size:24px; letter-spacing:-0.02em;">Tring Farmers' Market</span>
+        <span class="spec" style="color:var(--n500);">Second Saturday</span>
+      </div>
+      <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; border-bottom:2px solid var(--n800); padding:14px 0;">
+        <span style="font-weight:800; font-size:24px; letter-spacing:-0.02em; color:var(--n500);">Market to confirm</span>
+        <span class="spec" style="color:var(--n600);">Placeholder</span>
+      </div>
+      <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; border-bottom:2px solid var(--n800); padding:14px 0;">
+        <span style="font-weight:800; font-size:24px; letter-spacing:-0.02em; color:var(--n500);">Stockist to confirm</span>
+        <span class="spec" style="color:var(--n600);">Placeholder</span>
+      </div>
+    </div>
+    <div style="display:flex; align-items:center; gap:18px; margin-top:34px;">
+      <img src="assets/ncass.jpg" alt="NCASS member" style="height:42px; filter:grayscale(1) invert(1) contrast(1.1);">
+      <span style="font-size:13px; color:var(--n400);">NCASS member · catering and events</span>
+    </div>
+  </div>
+  <div id="trade" class="ground-cream on-cream" style="padding:68px 40px;">
+    <div class="micro" style="letter-spacing:0.24em; color:var(--n600); margin-bottom:30px;">Trade &amp; wholesale</div>
+    <h3 style="font-size:38px; margin:0 0 18px; letter-spacing:-0.03em; max-width:20ch;">Stock the real thing</h3>
+    <p class="lead" style="max-width:46ch; margin:0 0 30px; color:var(--n700);">Delis, farm shops, butchers and caterers. Wholesale price, minimum order and the line sheet are behind a short form.</p>
+    <a href="wholesale.html" class="btn btn-ink" style="padding:15px 22px;">Request trade terms</a>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section class="cols-2" style="gap:48px; align-items:end; padding:64px 40px; border-bottom:2px solid var(--n800);">
+  <div>
+    <h3 style="font-size:30px; margin:0 0 12px; letter-spacing:-0.03em;">Ten per cent off your first jar</h3>
+    <p style="font-size:14px; color:var(--n400); max-width:46ch;">Recipes, market dates and the odd Argentine opinion about how to cook steak.</p>
+  </div>
+  <form style="display:flex; gap:12px;" onsubmit="newsletterSignup(event)">
+    <label class="field-label" for="nl-email" style="position:absolute; left:-9999px;">Email address</label>
+    <input class="input" type="email" id="nl-email" placeholder="Email address" required style="flex:1;">
+    <button type="submit" class="btn btn-cream" style="padding:15px 22px;">Sign up</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div>
+    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:22px; width:auto; margin-bottom:18px;">
+    <p style="font-size:13px; line-height:1.75; color:var(--n500); max-width:30ch;">Specialty food and delicacies. Born in Argentina, made in the UK. Hertfordshire, England.</p>
+  </div>
+  <div class="footer-col">
+    <div class="footer-h">Shop</div>
+    <a class="u" href="product-chimi-churri.html">Chimi Churri</a>
+    <a class="u" href="product-chilli-churri.html">Chilli Churri</a>
+    <a class="u" href="product-aubergines-escabeche.html">Escabeche</a>
+    <a class="u" href="product-gift-box.html">Gift box</a>
+    <a class="u" href="boutique.html">Boutique</a>
+  </div>
+  <div class="footer-col">
+    <div class="footer-h">Bacanas</div>
+    <a class="u" href="story.html">Our story</a>
+    <a class="u" href="recipes.html">Recipes</a>
+    <a class="u" href="wholesale.html">Wholesale</a>
+    <a class="u" href="contact.html">Contact</a>
+  </div>
+  <div class="footer-col">
+    <div class="footer-h">Follow</div>
+    <a class="u" href="https://www.instagram.com/bacanasuk" rel="noopener">Instagram</a>
+    <a class="u" href="https://www.facebook.com/bacanasuk" rel="noopener">Facebook</a>
+    <a class="u" href="contact.html">WhatsApp</a>
+  </div>
+</footer>
+
+<!-- Basket drawer -->
+<div class="drawer-backdrop" id="drawer-backdrop" onclick="closeBasket()"></div>
+<aside class="drawer" id="basket-drawer" aria-label="Basket">
+  <div class="drawer-head">
+    <span class="navlink" data-basket-count>Basket (0)</span>
+    <button type="button" class="nav-basket navlink" onclick="closeBasket()">Close</button>
+  </div>
+  <div class="drawer-body" id="drawer-lines"></div>
+  <div class="drawer-foot" id="drawer-foot"></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/site.js"></script>
+</body>
+</html>

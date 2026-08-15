@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wholesale &amp; Trade — Bacanas</title>
+<meta name="description" content="Stock genuinely Argentine chimichurri. Trade terms, minimum order and the line sheet for delis, farm shops, butchers and caterers.">
+<link rel="icon" type="image/png" href="assets/mark-ink.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<!--NAV-->
+
+<header class="page-head" style="border-bottom:2px solid var(--cream);">
+  <h1 class="kicker" style="margin-bottom:20px;">Trade &amp; wholesale</h1>
+  <p class="display">Stock the real thing.</p>
+  <p class="lead" style="color:var(--n400); max-width:52ch; margin-top:18px;">The only genuinely Argentine chimichurri at the artisan tier — Argentine founder, family recipe, Great Taste 2021. Made in Hertfordshire, NCASS member.</p>
+</header>
+
+<section class="cols-2" style="border-bottom:2px solid var(--cream);">
+  <div style="padding:64px 40px; border-right:2px solid var(--cream);">
+    <div class="micro" style="letter-spacing:0.24em; color:var(--n500); margin-bottom:30px;">Why it sells</div>
+    <div style="display:flex; flex-direction:column;">
+      <div style="border-bottom:2px solid var(--n800); padding:0 0 16px;">
+        <div style="font-weight:800; font-size:22px; letter-spacing:-0.02em;">A position nobody else holds</div>
+        <p style="font-size:14px; line-height:1.7; color:var(--n400); margin-top:8px; max-width:50ch;">Every competitor says "South American-inspired". Bacanas is Argentine — founder, recipe and salt.</p>
+      </div>
+      <div style="border-bottom:2px solid var(--n800); padding:16px 0;">
+        <div style="font-weight:800; font-size:22px; letter-spacing:-0.02em;">Judged, not claimed</div>
+        <p style="font-size:14px; line-height:1.7; color:var(--n400); margin-top:8px; max-width:50ch;">Great Taste 2021 for the original recipe, blind-tasted by the Guild of Fine Food.</p>
+      </div>
+      <div style="border-bottom:2px solid var(--n800); padding:16px 0;">
+        <div style="font-weight:800; font-size:22px; letter-spacing:-0.02em;">A story on every jar</div>
+        <p style="font-size:14px; line-height:1.7; color:var(--n400); margin-top:8px; max-width:50ch;">Betsabe's family recipe from Rosario — the kind of provenance customers ask about at the counter.</p>
+      </div>
+    </div>
+    <div style="display:flex; align-items:center; gap:18px; margin-top:34px;">
+      <img src="assets/ncass.jpg" alt="NCASS member" style="height:42px; filter:grayscale(1) invert(1) contrast(1.1);">
+      <span style="font-size:13px; color:var(--n400);">NCASS member · catering and events</span>
+    </div>
+    <div class="ph-frame on-ink" style="height:90px; margin-top:34px;">Stockist logos — to add as accounts open</div>
+  </div>
+
+  <div class="ground-cream on-cream" style="padding:64px 40px;">
+    <div id="trade-form-wrap">
+      <div class="micro" style="letter-spacing:0.24em; color:var(--n600); margin-bottom:30px;">Request trade terms</div>
+      <p style="font-size:14px; line-height:1.75; color:var(--n700); max-width:46ch; margin-bottom:30px;">Wholesale price, minimum order and the line sheet, straight back to your inbox.</p>
+      <form onsubmit="revealTerms(event)" style="display:flex; flex-direction:column; gap:18px; max-width:440px;">
+        <div>
+          <label class="field-label" for="tf-business">Business name</label>
+          <input class="input" id="tf-business" required autocomplete="organization">
+        </div>
+        <div>
+          <label class="field-label" for="tf-name">Your name</label>
+          <input class="input" id="tf-name" required autocomplete="name">
+        </div>
+        <div>
+          <label class="field-label" for="tf-email">Email</label>
+          <input class="input" type="email" id="tf-email" required autocomplete="email">
+        </div>
+        <div>
+          <label class="field-label" for="tf-type">Business type</label>
+          <select class="input" id="tf-type" required>
+            <option value="">Choose…</option>
+            <option>Deli / farm shop</option>
+            <option>Butcher</option>
+            <option>Caterer / events</option>
+            <option>Restaurant</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-ink" style="padding:15px 22px; align-self:flex-start;">Request trade terms</button>
+      </form>
+    </div>
+
+    <div id="trade-terms" hidden>
+      <div class="micro" style="letter-spacing:0.24em; color:var(--n600); margin-bottom:30px;">Trade terms</div>
+      <div style="display:flex; flex-direction:column; max-width:440px;">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:2px solid var(--n300); padding:0 0 14px;">
+          <span class="spec" style="color:var(--n600);">Wholesale price</span>
+          <span style="font-weight:800; font-size:26px;">£3.25 / jar</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:2px solid var(--n300); padding:14px 0;">
+          <span class="spec" style="color:var(--n600);">Minimum order</span>
+          <span style="font-weight:800; font-size:26px;">12 jars</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:2px solid var(--ink); padding:14px 0;">
+          <span class="spec" style="color:var(--n600);">RRP</span>
+          <span style="font-weight:800; font-size:26px;">£6.95</span>
+        </div>
+      </div>
+      <p style="font-size:14px; line-height:1.75; color:var(--n700); max-width:46ch; margin-top:26px;">Thank you — the line sheet PDF is on its way to your inbox, and Betsabe will follow up personally.</p>
+      <p class="micro" style="color:var(--n600); margin-top:14px;">Demo build — on the live site this emails the line sheet and notifies Betsabe.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+function revealTerms(e) {
+  e.preventDefault();
+  document.getElementById('trade-form-wrap').hidden = true;
+  document.getElementById('trade-terms').hidden = false;
+}
+</script>
+
+<!--FOOT-->
+</body>
+</html>

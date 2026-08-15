@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout — Bacanas</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="assets/mark-ink.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="annbar">
+  <span>Specialty food &amp; delicacies</span>
+  <span>Great Taste 2021</span>
+  <span>Free UK delivery over £30</span>
+</div>
+
+<nav class="nav" aria-label="Main">
+  <a href="index.html" class="brand">
+    <img src="assets/mark-cream.png" alt="" style="height:34px; width:34px;">
+    <span class="brand-rule"></span>
+    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px; width:auto;">
+  </a>
+  <div class="navlinks navlink">
+    <a class="u" href="shop.html">Shop</a>
+    <a class="u" href="story.html">Our Story</a>
+    <a class="u" href="index.html#sourcing">Sourcing</a>
+    <a class="u" href="recipes.html">Recipes</a>
+    <a class="u" href="wholesale.html">Wholesale</a>
+  </div>
+  <div style="display:flex; align-items:center; gap:22px;">
+    <button type="button" class="nav-basket navlink" data-basket-count onclick="openBasket()">Basket (0)</button>
+    <button type="button" class="nav-burger navlink" aria-label="Open menu" onclick="toggleMenu(true)">Menu</button>
+  </div>
+</nav>
+
+<div class="menu-drawer" id="menu-drawer">
+  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px;">
+    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px;">
+    <button type="button" class="nav-burger navlink" style="display:block;" onclick="toggleMenu(false)">Close</button>
+  </div>
+  <a href="shop.html">Shop</a>
+  <a href="story.html">Our Story</a>
+  <a href="index.html#sourcing">Sourcing</a>
+  <a href="recipes.html">Recipes</a>
+  <a href="wholesale.html">Wholesale</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<div class="annbar" style="justify-content:center; border-top:0; background:var(--cream); color:var(--ink); border-bottom:2px solid var(--ink);">
+  <span style="letter-spacing:0.22em;">Test mode — no payment is taken on this demo build</span>
+</div>
+
+<header class="page-head" style="border-bottom:2px solid var(--cream); padding-bottom:36px;">
+  <h1 class="kicker" style="margin-bottom:20px;">Checkout</h1>
+  <p class="display" style="font-size:clamp(32px,4vw,44px);">Nearly at the table.</p>
+</header>
+
+<section class="cols-2" style="grid-template-columns: 7fr 5fr; border-bottom:2px solid var(--cream); align-items:start;">
+  <form id="checkout-form" style="padding:56px 48px 64px 40px; border-right:2px solid var(--cream);" onsubmit="placeOrder(event)">
+    <div class="micro" style="letter-spacing:0.24em; color:var(--n500); margin-bottom:26px;">Contact</div>
+    <div style="display:flex; flex-direction:column; gap:18px; max-width:520px;">
+      <div>
+        <label class="field-label" for="co-email">Email</label>
+        <input class="input" type="email" id="co-email" required autocomplete="email">
+      </div>
+    </div>
+
+    <div class="micro" style="letter-spacing:0.24em; color:var(--n500); margin:38px 0 26px; border-top:2px solid var(--n800); padding-top:30px;">Delivery address</div>
+    <div style="display:flex; flex-direction:column; gap:18px; max-width:520px;">
+      <div>
+        <label class="field-label" for="co-name">Full name</label>
+        <input class="input" id="co-name" required autocomplete="name">
+      </div>
+      <div>
+        <label class="field-label" for="co-addr1">Address</label>
+        <input class="input" id="co-addr1" required autocomplete="address-line1">
+      </div>
+      <div class="cols-2" style="gap:18px;">
+        <div>
+          <label class="field-label" for="co-city">Town / city</label>
+          <input class="input" id="co-city" required autocomplete="address-level2">
+        </div>
+        <div>
+          <label class="field-label" for="co-postcode">Postcode</label>
+          <input class="input" id="co-postcode" required autocomplete="postal-code">
+        </div>
+      </div>
+    </div>
+
+    <div class="micro" style="letter-spacing:0.24em; color:var(--n500); margin:38px 0 26px; border-top:2px solid var(--n800); padding-top:30px;">Delivery</div>
+    <div style="display:flex; flex-direction:column; max-width:520px;" id="delivery-options">
+      <label style="display:flex; justify-content:space-between; gap:16px; border:2px solid var(--n700); padding:16px; cursor:pointer;">
+        <span style="display:flex; gap:12px; align-items:center;">
+          <input type="radio" name="delivery" value="standard" checked onchange="renderSummary()">
+          <span style="font-size:14px;">Standard UK delivery <span class="micro" style="color:var(--n500);">(rate is a placeholder)</span></span>
+        </span>
+        <span style="font-weight:800;" id="std-rate">£3.95</span>
+      </label>
+    </div>
+
+    <div class="micro" style="letter-spacing:0.24em; color:var(--n500); margin:38px 0 26px; border-top:2px solid var(--n800); padding-top:30px;">Payment — test mode</div>
+    <div style="display:flex; flex-direction:column; gap:18px; max-width:520px;">
+      <div>
+        <label class="field-label" for="co-card">Card number</label>
+        <input class="input" id="co-card" inputmode="numeric" placeholder="4242 4242 4242 4242" value="4242 4242 4242 4242">
+      </div>
+      <div class="cols-2" style="gap:18px;">
+        <div>
+          <label class="field-label" for="co-exp">Expiry</label>
+          <input class="input" id="co-exp" placeholder="12/28" value="12/28">
+        </div>
+        <div>
+          <label class="field-label" for="co-cvc">CVC</label>
+          <input class="input" id="co-cvc" placeholder="123" value="123">
+        </div>
+      </div>
+      <p class="micro" style="color:var(--n500);">Demo build — fields are pre-filled with test values and nothing is charged. The live site uses Shopify Checkout.</p>
+    </div>
+
+    <button type="submit" class="btn btn-cream" style="padding:16px 26px; margin-top:36px;">Place order — test mode</button>
+  </form>
+
+  <aside style="padding:56px 40px;">
+    <div class="micro" style="letter-spacing:0.24em; color:var(--n500); margin-bottom:26px;">Your order</div>
+    <div id="summary-lines"></div>
+    <div style="margin-top:26px;">
+      <label class="field-label" for="co-code">Discount code</label>
+      <div style="display:flex; gap:10px;">
+        <input class="input" id="co-code" placeholder="From your newsletter sign-up" style="flex:1;">
+        <button type="button" class="btn btn-outline" onclick="applyCode()">Apply</button>
+      </div>
+      <p class="micro" id="code-msg" style="color:var(--n500); margin-top:10px;"></p>
+    </div>
+    <div id="summary-totals" style="margin-top:26px;"></div>
+  </aside>
+</section>
+
+<script>
+let applied = false;
+
+function currentTotals() {
+  const sub = Basket.subtotal();
+  const discount = applied ? sub * 0.10 : 0;
+  const delivery = (sub - discount) >= FREE_DELIVERY ? 0 : 3.95;
+  return { sub, discount, delivery, total: sub - discount + delivery };
+}
+
+function applyCode() {
+  const val = document.getElementById('co-code').value.trim().toUpperCase();
+  const msg = document.getElementById('code-msg');
+  if (val === DISCOUNT_CODE) {
+    applied = true;
+    msg.textContent = 'Code applied — 10% off your first order.';
+  } else {
+    applied = false;
+    msg.textContent = 'That code isn\'t recognised.';
+  }
+  renderSummary();
+}
+
+function renderSummary() {
+  const b = Basket.read();
+  const ids = Object.keys(b).filter(id => PRODUCTS[id]);
+  const lines = document.getElementById('summary-lines');
+  if (!ids.length) {
+    lines.innerHTML = '<p style="color:var(--n500); font-size:14px;">Your basket is empty — <a href="shop.html">shop the sauces</a>.</p>';
+    document.getElementById('summary-totals').innerHTML = '';
+    return;
+  }
+  lines.innerHTML = ids.map(id => {
+    const p = PRODUCTS[id], q = b[id];
+    return `<div style="display:flex; justify-content:space-between; gap:16px; border-bottom:2px solid var(--n800); padding:12px 0;">
+      <span style="font-size:14px;">${p.title} <span style="color:var(--n500);">× ${q}</span></span>
+      <span style="font-weight:800; font-size:14px;">${gbp(p.price * q)}</span>
+    </div>`;
+  }).join('');
+  const t = currentTotals();
+  document.getElementById('summary-totals').innerHTML = `
+    <div style="display:flex; justify-content:space-between; padding:6px 0; font-size:14px;"><span>Subtotal</span><span>${gbp(t.sub)}</span></div>
+    ${t.discount ? `<div style="display:flex; justify-content:space-between; padding:6px 0; font-size:14px; color:var(--n400);"><span>Discount (10%)</span><span>−${gbp(t.discount)}</span></div>` : ''}
+    <div style="display:flex; justify-content:space-between; padding:6px 0 14px; font-size:14px; border-bottom:2px solid var(--n800);"><span>Delivery</span><span>${t.delivery ? gbp(t.delivery) : 'Free'}</span></div>
+    <div style="display:flex; justify-content:space-between; padding:16px 0 0; align-items:baseline;"><span class="navlink">Total</span><span style="font-weight:800; font-size:26px;">${gbp(t.total)}</span></div>`;
+}
+
+function placeOrder(e) {
+  e.preventDefault();
+  if (!Basket.count()) { alert('Your basket is empty.'); return; }
+  const t = currentTotals();
+  const order = {
+    number: 'BAC-' + Date.now().toString(36).toUpperCase().slice(-6),
+    items: Basket.read(),
+    email: document.getElementById('co-email').value,
+    name: document.getElementById('co-name').value,
+    totals: t,
+    placed: new Date().toISOString()
+  };
+  localStorage.setItem('bacanas-last-order', JSON.stringify(order));
+  Basket.clear();
+  window.location.href = 'confirmation.html';
+}
+
+document.addEventListener('DOMContentLoaded', renderSummary);
+</script>
+
+<!-- Footer -->
+<footer class="footer">
+  <div>
+    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:22px; width:auto; margin-bottom:18px;">
+    <p style="font-size:13px; line-height:1.75; color:var(--n500); max-width:30ch;">Specialty food and delicacies. Born in Argentina, made in the UK. Hertfordshire, England.</p>
+  </div>
+  <div class="footer-col">
+    <div class="footer-h">Shop</div>
+    <a class="u" href="product-chimi-churri.html">Chimi Churri</a>
+    <a class="u" href="product-chilli-churri.html">Chilli Churri</a>
+    <a class="u" href="product-aubergines-escabeche.html">Escabeche</a>
+    <a class="u" href="product-gift-box.html">Gift box</a>
+    <a class="u" href="boutique.html">Boutique</a>
+  </div>
+  <div class="footer-col">
+    <div class="footer-h">Bacanas</div>
+    <a class="u" href="story.html">Our story</a>
+    <a class="u" href="recipes.html">Recipes</a>
+    <a class="u" href="wholesale.html">Wholesale</a>
+    <a class="u" href="contact.html">Contact</a>
+  </div>
+  <div class="footer-col">
+    <div class="footer-h">Follow</div>
+    <a class="u" href="https://www.instagram.com/bacanasuk" rel="noopener">Instagram</a>
+    <a class="u" href="https://www.facebook.com/bacanasuk" rel="noopener">Facebook</a>
+    <a class="u" href="contact.html">WhatsApp</a>
+  </div>
+</footer>
+
+<!-- Basket drawer -->
+<div class="drawer-backdrop" id="drawer-backdrop" onclick="closeBasket()"></div>
+<aside class="drawer" id="basket-drawer" aria-label="Basket">
+  <div class="drawer-head">
+    <span class="navlink" data-basket-count>Basket (0)</span>
+    <button type="button" class="nav-basket navlink" onclick="closeBasket()">Close</button>
+  </div>
+  <div class="drawer-body" id="drawer-lines"></div>
+  <div class="drawer-foot" id="drawer-foot"></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/site.js"></script>
+</body>
+</html>
