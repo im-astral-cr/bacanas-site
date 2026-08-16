@@ -3,72 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Order confirmed — Bacanas</title>
+<title>Order confirmed · Bacanas</title>
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/png" href="assets/mark-ink.png">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<div class="annbar">
-  <span>Specialty food &amp; delicacies</span>
-  <span>Great Taste 2021</span>
-  <span>Free UK delivery over £30</span>
-</div>
+<div class="topbar">Great Taste 2021 ★ &nbsp;·&nbsp; Free UK delivery over £30 &nbsp;·&nbsp; Made in small batches in Hertfordshire</div>
 
-<nav class="nav" aria-label="Main">
-  <a href="index.html" class="brand">
-    <img src="assets/mark-cream.png" alt="" style="height:34px; width:34px;">
-    <span class="brand-rule"></span>
-    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px; width:auto;">
-  </a>
-  <div class="navlinks navlink">
-    <a class="u" href="shop.html">Shop</a>
-    <a class="u" href="story.html">Our Story</a>
-    <a class="u" href="index.html#sourcing">Sourcing</a>
-    <a class="u" href="recipes.html">Recipes</a>
-    <a class="u" href="wholesale.html">Wholesale</a>
+<div class="nav-outer">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">
+        <img src="assets/mark-ink.png" alt="" style="height:40px; width:40px;">
+        <img src="assets/wordmark-ink.png" alt="Bacanas" style="height:15px; width:auto;">
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="shop.html">Shop</a>
+        <a href="story.html">Our Story</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="wholesale.html">Wholesale</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-right">
+        <button type="button" class="btn btn-terra btn-sm" data-basket-count onclick="openBasket()">Basket (0)</button>
+        <button type="button" class="nav-burger" aria-label="Open menu" onclick="toggleMenu(true)">Menu</button>
+      </div>
+    </nav>
   </div>
-  <div style="display:flex; align-items:center; gap:22px;">
-    <button type="button" class="nav-basket navlink" data-basket-count onclick="openBasket()">Basket (0)</button>
-    <button type="button" class="nav-burger navlink" aria-label="Open menu" onclick="toggleMenu(true)">Menu</button>
-  </div>
-</nav>
+</div>
 
 <div class="menu-drawer" id="menu-drawer">
-  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px;">
-    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px;">
-    <button type="button" class="nav-burger navlink" style="display:block;" onclick="toggleMenu(false)">Close</button>
+  <div class="wrap" style="padding:0;">
+    <div class="menu-head">
+      <img src="assets/wordmark-ink.png" alt="Bacanas" style="height:15px;">
+      <button type="button" class="nav-burger" style="display:block;" onclick="toggleMenu(false)">Close</button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="shop.html">Shop</a>
+      <a href="story.html">Our Story</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="wholesale.html">Wholesale</a>
+      <a href="contact.html">Contact</a>
+      <a href="boutique.html">Boutique</a>
+    </nav>
   </div>
-  <a href="shop.html">Shop</a>
-  <a href="story.html">Our Story</a>
-  <a href="index.html#sourcing">Sourcing</a>
-  <a href="recipes.html">Recipes</a>
-  <a href="wholesale.html">Wholesale</a>
-  <a href="contact.html">Contact</a>
 </div>
 
-<header class="page-head" style="border-bottom:2px solid var(--cream);">
-  <div class="eyebrow" style="margin-bottom:22px;" id="conf-number">Order</div>
-  <h1 class="display" style="font-size:clamp(36px,4.6vw,58px);">Gracias. It's on its way to the kitchen.</h1>
-  <p class="lead" style="color:var(--n400); max-width:52ch; margin-top:20px;" id="conf-sub">Your order is confirmed.</p>
+<header class="wrap page-head">
+  <div class="kicker kicker-green" id="conf-number">Order</div>
+  <h1 class="display">Gracias. It's on its way to the kitchen.</h1>
+  <p class="lede" id="conf-sub">Your order is confirmed.</p>
 </header>
 
-<section class="cols-3" style="border-bottom:2px solid var(--cream);">
-  <div style="padding:48px 32px; border-right:2px solid var(--n800);">
-    <div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:16px;">01 · What happens next</div>
-    <p style="font-size:15px; line-height:1.7; color:var(--n300);">Betsabe packs every order herself. You'll get a dispatch email when your jars leave Hertfordshire — usually within two working days.</p>
-  </div>
-  <div style="padding:48px 32px; border-right:2px solid var(--n800);">
-    <div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:16px;">02 · While you wait</div>
-    <p style="font-size:15px; line-height:1.7; color:var(--n300);">Decide what the first jar goes on. Our money is on the <a href="chimichurri-eggs-on-toast.html">eggs</a> — it's ready before the kettle is.</p>
-  </div>
-  <div style="padding:48px 32px;">
-    <div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:16px;">03 · One favour</div>
-    <p style="font-size:15px; line-height:1.7; color:var(--n300);">When you've tasted it, tell us what you think. Reviews from real customers are the one thing a family business can't make in small batches.</p>
+<section class="wrap" style="padding-bottom:56px;">
+  <div class="tiles">
+    <div class="tile">
+      <div class="where">01 · What happens next</div>
+      <p style="font-size:15px; line-height:1.7;">Betsabe packs every order herself. You'll get a dispatch email when your jars leave Hertfordshire, usually within two working days.</p>
+    </div>
+    <div class="tile">
+      <div class="where">02 · While you wait</div>
+      <p style="font-size:15px; line-height:1.7;">Decide what the first jar goes on. Our money is on the <a class="link-terra" href="chimichurri-eggs-on-toast.html">eggs</a>: ready before the kettle is.</p>
+    </div>
+    <div class="tile">
+      <div class="where">03 · One favour</div>
+      <p style="font-size:15px; line-height:1.7;">When you've tasted it, tell us what you think. Reviews from real customers are the one thing a family business can't make in small batches.</p>
+    </div>
   </div>
 </section>
 
-<section style="padding:56px 40px; border-bottom:2px solid var(--n800);" id="conf-order"></section>
+<section class="wrap" style="padding-bottom:84px;" id="conf-order"></section>
 
 <script>
 document.addEventListener('DOMContentLoaded', () => {
@@ -76,63 +81,71 @@ document.addEventListener('DOMContentLoaded', () => {
   try { order = JSON.parse(localStorage.getItem('bacanas-last-order')); } catch {}
   if (!order) {
     document.getElementById('conf-sub').textContent = 'No recent order found on this device.';
-    document.getElementById('conf-order').innerHTML = '<a class="btn btn-cream" href="shop.html">Shop the sauces</a>';
+    document.getElementById('conf-order').innerHTML = '<a class="btn btn-terra" href="shop.html">Shop the sauces</a>';
     return;
   }
   document.getElementById('conf-number').textContent = 'Order ' + order.number + ' · test mode';
   document.getElementById('conf-sub').textContent =
-    'A confirmation is on its way to ' + order.email + '. (Demo build — no email is actually sent and no payment was taken.)';
+    'A confirmation is on its way to ' + order.email + '. (Demo build: no email is actually sent and no payment was taken.)';
   const lines = Object.entries(order.items).map(([id, q]) => {
     const p = PRODUCTS[id];
-    return p ? `<div style="display:flex; justify-content:space-between; max-width:520px; gap:16px; border-bottom:2px solid var(--n800); padding:12px 0;">
-      <span style="font-size:14px;">${p.title} <span style="color:var(--n500);">× ${q}</span></span>
-      <span style="font-weight:800; font-size:14px;">${gbp(p.price * q)}</span></div>` : '';
+    return p ? `<div class="sum-line" style="border-bottom:1px solid var(--line);">
+      <span>${p.title} <span style="color:var(--softer);">× ${q}</span></span>
+      <span style="font-weight:600;">${gbp(p.price * q)}</span></div>` : '';
   }).join('');
   document.getElementById('conf-order').innerHTML = `
-    <div class="micro" style="letter-spacing:0.24em; color:var(--n500); margin-bottom:20px;">Your order</div>
-    ${lines}
-    <div style="display:flex; justify-content:space-between; max-width:520px; padding:16px 0 0; align-items:baseline;">
-      <span class="navlink">Total ${order.totals.delivery ? '(incl. delivery)' : '(free delivery)'}</span>
-      <span style="font-weight:800; font-size:26px;">${gbp(order.totals.total)}</span>
+    <div style="max-width:520px; background:var(--panel); border-radius:10px; padding:30px;">
+      <div class="kicker" style="margin-bottom:18px;">Your order</div>
+      ${lines}
+      <div class="sum-total">
+        <span style="font-weight:600;">Total ${order.totals.delivery ? '(incl. delivery)' : '(free delivery)'}</span>
+        <b>${gbp(order.totals.total)}</b>
+      </div>
     </div>`;
 });
 </script>
 
-<!-- Footer -->
 <footer class="footer">
-  <div>
-    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:22px; width:auto; margin-bottom:18px;">
-    <p style="font-size:13px; line-height:1.75; color:var(--n500); max-width:30ch;">Specialty food and delicacies. Born in Argentina, made in the UK. Hertfordshire, England.</p>
-  </div>
-  <div class="footer-col">
-    <div class="footer-h">Shop</div>
-    <a class="u" href="product-chimi-churri.html">Chimi Churri</a>
-    <a class="u" href="product-chilli-churri.html">Chilli Churri</a>
-    <a class="u" href="product-aubergines-escabeche.html">Escabeche</a>
-    <a class="u" href="product-gift-box.html">Gift box</a>
-    <a class="u" href="boutique.html">Boutique</a>
-  </div>
-  <div class="footer-col">
-    <div class="footer-h">Bacanas</div>
-    <a class="u" href="story.html">Our story</a>
-    <a class="u" href="recipes.html">Recipes</a>
-    <a class="u" href="wholesale.html">Wholesale</a>
-    <a class="u" href="contact.html">Contact</a>
-  </div>
-  <div class="footer-col">
-    <div class="footer-h">Follow</div>
-    <a class="u" href="https://www.instagram.com/bacanasuk" rel="noopener">Instagram</a>
-    <a class="u" href="https://www.facebook.com/bacanasuk" rel="noopener">Facebook</a>
-    <a class="u" href="contact.html">WhatsApp</a>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/wordmark-ink.png" alt="Bacanas" style="height:18px; width:auto; margin-bottom:16px;">
+        <p style="font-size:14.5px; line-height:1.7; color:var(--soft); max-width:32ch;">Specialty food and delicacies. Born in Argentina, made in the UK. Hertfordshire, England.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-h">Shop</div>
+        <a href="product-chimi-churri.html">Chimi Churri</a>
+        <a href="product-chilli-churri.html">Chilli Churri</a>
+        <a href="product-aubergines-escabeche.html">Escabeche</a>
+        <a href="product-gift-box.html">Gift box</a>
+        <a href="boutique.html">Boutique</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-h">Bacanas</div>
+        <a href="story.html">Our story</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="wholesale.html">Wholesale</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-h">Follow</div>
+        <a href="https://www.instagram.com/bacanasuk" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/bacanasuk" rel="noopener">Facebook</a>
+        <a href="contact.html">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>© 2026 Bacanas. All rights reserved.</span>
+      <span>Great Taste 2021 ★ &nbsp;·&nbsp; NCASS member</span>
+    </div>
   </div>
 </footer>
 
-<!-- Basket drawer -->
 <div class="drawer-backdrop" id="drawer-backdrop" onclick="closeBasket()"></div>
 <aside class="drawer" id="basket-drawer" aria-label="Basket">
   <div class="drawer-head">
-    <span class="navlink" data-basket-count>Basket (0)</span>
-    <button type="button" class="nav-basket navlink" onclick="closeBasket()">Close</button>
+    <b data-basket-title>Your basket</b>
+    <button type="button" class="drawer-close" onclick="closeBasket()">Close</button>
   </div>
   <div class="drawer-body" id="drawer-lines"></div>
   <div class="drawer-foot" id="drawer-foot"></div>

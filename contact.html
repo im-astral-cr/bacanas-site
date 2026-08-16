@@ -3,96 +3,111 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact — Bacanas</title>
-<meta name="description" content="Talk to Betsabe — WhatsApp first, form second. Wholesale, catering, markets and anything about the sauces.">
+<title>Contact · Bacanas</title>
+<meta name="description" content="Talk to Betsabe. WhatsApp first, form second. Wholesale, catering, markets and anything about the sauces.">
 <link rel="icon" type="image/png" href="assets/mark-ink.png">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<div class="annbar">
-  <span>Specialty food &amp; delicacies</span>
-  <span>Great Taste 2021</span>
-  <span>Free UK delivery over £30</span>
-</div>
+<div class="topbar">Great Taste 2021 ★ &nbsp;·&nbsp; Free UK delivery over £30 &nbsp;·&nbsp; Made in small batches in Hertfordshire</div>
 
-<nav class="nav" aria-label="Main">
-  <a href="index.html" class="brand">
-    <img src="assets/mark-cream.png" alt="" style="height:34px; width:34px;">
-    <span class="brand-rule"></span>
-    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px; width:auto;">
-  </a>
-  <div class="navlinks navlink">
-    <a class="u" href="shop.html">Shop</a>
-    <a class="u" href="story.html">Our Story</a>
-    <a class="u" href="index.html#sourcing">Sourcing</a>
-    <a class="u" href="recipes.html">Recipes</a>
-    <a class="u" href="wholesale.html">Wholesale</a>
+<div class="nav-outer">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">
+        <img src="assets/mark-ink.png" alt="" style="height:40px; width:40px;">
+        <img src="assets/wordmark-ink.png" alt="Bacanas" style="height:15px; width:auto;">
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="shop.html">Shop</a>
+        <a href="story.html">Our Story</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="wholesale.html">Wholesale</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-right">
+        <button type="button" class="btn btn-terra btn-sm" data-basket-count onclick="openBasket()">Basket (0)</button>
+        <button type="button" class="nav-burger" aria-label="Open menu" onclick="toggleMenu(true)">Menu</button>
+      </div>
+    </nav>
   </div>
-  <div style="display:flex; align-items:center; gap:22px;">
-    <button type="button" class="nav-basket navlink" data-basket-count onclick="openBasket()">Basket (0)</button>
-    <button type="button" class="nav-burger navlink" aria-label="Open menu" onclick="toggleMenu(true)">Menu</button>
-  </div>
-</nav>
+</div>
 
 <div class="menu-drawer" id="menu-drawer">
-  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px;">
-    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px;">
-    <button type="button" class="nav-burger navlink" style="display:block;" onclick="toggleMenu(false)">Close</button>
+  <div class="wrap" style="padding:0;">
+    <div class="menu-head">
+      <img src="assets/wordmark-ink.png" alt="Bacanas" style="height:15px;">
+      <button type="button" class="nav-burger" style="display:block;" onclick="toggleMenu(false)">Close</button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="shop.html">Shop</a>
+      <a href="story.html">Our Story</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="wholesale.html">Wholesale</a>
+      <a href="contact.html">Contact</a>
+      <a href="boutique.html">Boutique</a>
+    </nav>
   </div>
-  <a href="shop.html">Shop</a>
-  <a href="story.html">Our Story</a>
-  <a href="index.html#sourcing">Sourcing</a>
-  <a href="recipes.html">Recipes</a>
-  <a href="wholesale.html">Wholesale</a>
-  <a href="contact.html">Contact</a>
 </div>
 
-<header class="page-head" style="border-bottom:2px solid var(--cream);">
-  <h1 class="kicker" style="margin-bottom:20px;">Contact</h1>
-  <p class="display">Talk to Betsabe.</p>
-  <p class="lead" style="color:var(--n400); max-width:52ch; margin-top:18px;">It's a family business — the person answering is the person who makes the sauce.</p>
+<header class="wrap page-head">
+  <div class="kicker">Contact</div>
+  <h1 class="display">Talk to Betsabe.</h1>
+  <p class="lede">It's a family business: the person answering is the person who makes the sauce.</p>
 </header>
 
-<section class="cols-2" style="border-bottom:2px solid var(--cream);">
-  <div style="padding:64px 40px; border-right:2px solid var(--cream);">
-    <div class="micro" style="letter-spacing:0.24em; color:var(--n500); margin-bottom:26px;">Fastest — WhatsApp</div>
-    <p style="font-size:14px; line-height:1.75; color:var(--n400); max-width:44ch; margin-bottom:26px;">For orders, markets, catering and wholesale. Usually the same day.</p>
-    <a class="btn btn-cream" href="#" onclick="alert('Demo build — connect the live WhatsApp number at launch.'); return false;">Message on WhatsApp</a>
-    <p class="micro" style="color:var(--n600); margin-top:14px;">Demo build · live WhatsApp number to connect at launch</p>
+<section class="wrap" style="padding-bottom:84px;">
+  <div class="two-col" style="align-items:start;">
 
-    <div style="margin-top:44px; border-top:2px solid var(--n800); padding-top:30px;">
-      <div class="micro" style="letter-spacing:0.24em; color:var(--n500); margin-bottom:20px;">Or find us in person</div>
-      <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; border-bottom:2px solid var(--n800); padding:0 0 14px;">
-        <span style="font-weight:800; font-size:22px; letter-spacing:-0.02em;">Tring Farmers' Market</span>
-        <span class="spec" style="color:var(--n500);">Second Saturday</span>
+    <div>
+      <div class="kicker kicker-green">Fastest: WhatsApp</div>
+      <p style="font-size:15.5px; line-height:1.7; color:var(--soft); max-width:44ch; margin:14px 0 24px;">For orders, markets, catering and wholesale. Usually the same day.</p>
+      <a class="btn btn-green" href="#" onclick="alert('Demo build: connect the live WhatsApp number at launch.'); return false;">Message on WhatsApp</a>
+      <p style="font-size:13px; color:var(--softer); margin-top:12px;">Demo build · live WhatsApp number to connect at launch</p>
+
+      <div style="margin-top:40px; padding-top:32px; border-top:1px solid var(--line);">
+        <div class="kicker">Or find us in person</div>
+        <div class="rows" style="margin-top:22px;">
+          <div class="row-item">
+            <span class="name">Tring Farmers' Market</span>
+            <span class="when">Second Saturday</span>
+          </div>
+          <div class="row-item pending">
+            <span class="name">Market to confirm</span>
+            <span class="when">Placeholder</span>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
 
-  <div class="ground-cream on-cream" style="padding:64px 40px;">
-    <div id="contact-form-wrap">
-      <div class="micro" style="letter-spacing:0.24em; color:var(--n600); margin-bottom:26px;">Or write to us</div>
-      <form onsubmit="contactSent(event)" style="display:flex; flex-direction:column; gap:18px; max-width:440px;">
-        <div>
-          <label class="field-label" for="cf-name">Your name</label>
-          <input class="input" id="cf-name" required autocomplete="name">
+    <div style="background:var(--panel); border-radius:10px; padding:40px;">
+      <div id="contact-form-wrap">
+        <div class="kicker">Or write to us</div>
+        <form class="form-stack" style="margin-top:24px;" onsubmit="contactSent(event)">
+          <div class="field">
+            <label class="field-label" for="cf-name">Your name</label>
+            <input class="input" id="cf-name" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label class="field-label" for="cf-email">Email</label>
+            <input class="input" type="email" id="cf-email" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label class="field-label" for="cf-msg">Message</label>
+            <textarea class="input" id="cf-msg" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-terra" style="align-self:flex-start;">Send</button>
+        </form>
+      </div>
+      <div id="contact-sent" hidden>
+        <div class="kicker kicker-green">Sent</div>
+        <div class="note note-green" style="margin-top:20px;">
+          Thank you. Betsabe will come back to you personally.<br>
+          <span style="font-size:13px; color:var(--softer);">Demo build: on the live site this delivers to the Bacanas inbox.</span>
         </div>
-        <div>
-          <label class="field-label" for="cf-email">Email</label>
-          <input class="input" type="email" id="cf-email" required autocomplete="email">
-        </div>
-        <div>
-          <label class="field-label" for="cf-msg">Message</label>
-          <textarea class="input" id="cf-msg" rows="6" required></textarea>
-        </div>
-        <button type="submit" class="btn btn-ink" style="padding:15px 22px; align-self:flex-start;">Send</button>
-      </form>
+      </div>
     </div>
-    <div id="contact-sent" hidden>
-      <div class="micro" style="letter-spacing:0.24em; color:var(--n600); margin-bottom:26px;">Sent</div>
-      <p style="font-size:15px; line-height:1.75; color:var(--n700); max-width:44ch;">Thank you — Betsabe will come back to you personally.</p>
-      <p class="micro" style="color:var(--n600); margin-top:14px;">Demo build — on the live site this delivers to the Bacanas inbox.</p>
-    </div>
+
   </div>
 </section>
 
@@ -104,41 +119,47 @@ function contactSent(e) {
 }
 </script>
 
-<!-- Footer -->
 <footer class="footer">
-  <div>
-    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:22px; width:auto; margin-bottom:18px;">
-    <p style="font-size:13px; line-height:1.75; color:var(--n500); max-width:30ch;">Specialty food and delicacies. Born in Argentina, made in the UK. Hertfordshire, England.</p>
-  </div>
-  <div class="footer-col">
-    <div class="footer-h">Shop</div>
-    <a class="u" href="product-chimi-churri.html">Chimi Churri</a>
-    <a class="u" href="product-chilli-churri.html">Chilli Churri</a>
-    <a class="u" href="product-aubergines-escabeche.html">Escabeche</a>
-    <a class="u" href="product-gift-box.html">Gift box</a>
-    <a class="u" href="boutique.html">Boutique</a>
-  </div>
-  <div class="footer-col">
-    <div class="footer-h">Bacanas</div>
-    <a class="u" href="story.html">Our story</a>
-    <a class="u" href="recipes.html">Recipes</a>
-    <a class="u" href="wholesale.html">Wholesale</a>
-    <a class="u" href="contact.html">Contact</a>
-  </div>
-  <div class="footer-col">
-    <div class="footer-h">Follow</div>
-    <a class="u" href="https://www.instagram.com/bacanasuk" rel="noopener">Instagram</a>
-    <a class="u" href="https://www.facebook.com/bacanasuk" rel="noopener">Facebook</a>
-    <a class="u" href="contact.html">WhatsApp</a>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/wordmark-ink.png" alt="Bacanas" style="height:18px; width:auto; margin-bottom:16px;">
+        <p style="font-size:14.5px; line-height:1.7; color:var(--soft); max-width:32ch;">Specialty food and delicacies. Born in Argentina, made in the UK. Hertfordshire, England.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-h">Shop</div>
+        <a href="product-chimi-churri.html">Chimi Churri</a>
+        <a href="product-chilli-churri.html">Chilli Churri</a>
+        <a href="product-aubergines-escabeche.html">Escabeche</a>
+        <a href="product-gift-box.html">Gift box</a>
+        <a href="boutique.html">Boutique</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-h">Bacanas</div>
+        <a href="story.html">Our story</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="wholesale.html">Wholesale</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-h">Follow</div>
+        <a href="https://www.instagram.com/bacanasuk" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/bacanasuk" rel="noopener">Facebook</a>
+        <a href="contact.html">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>© 2026 Bacanas. All rights reserved.</span>
+      <span>Great Taste 2021 ★ &nbsp;·&nbsp; NCASS member</span>
+    </div>
   </div>
 </footer>
 
-<!-- Basket drawer -->
 <div class="drawer-backdrop" id="drawer-backdrop" onclick="closeBasket()"></div>
 <aside class="drawer" id="basket-drawer" aria-label="Basket">
   <div class="drawer-head">
-    <span class="navlink" data-basket-count>Basket (0)</span>
-    <button type="button" class="nav-basket navlink" onclick="closeBasket()">Close</button>
+    <b data-basket-title>Your basket</b>
+    <button type="button" class="drawer-close" onclick="closeBasket()">Close</button>
   </div>
   <div class="drawer-body" id="drawer-lines"></div>
   <div class="drawer-foot" id="drawer-foot"></div>

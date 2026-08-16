@@ -3,123 +3,150 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Recipes — Bacanas</title>
+<title>Recipes · Bacanas</title>
 <meta name="description" content="What to do with a jar of Argentine chimichurri: eggs on toast, asado steak the Argentine way, roast potatoes and more.">
 <link rel="icon" type="image/png" href="assets/mark-ink.png">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<div class="annbar">
-  <span>Specialty food &amp; delicacies</span>
-  <span>Great Taste 2021</span>
-  <span>Free UK delivery over £30</span>
-</div>
+<div class="topbar">Great Taste 2021 ★ &nbsp;·&nbsp; Free UK delivery over £30 &nbsp;·&nbsp; Made in small batches in Hertfordshire</div>
 
-<nav class="nav" aria-label="Main">
-  <a href="index.html" class="brand">
-    <img src="assets/mark-cream.png" alt="" style="height:34px; width:34px;">
-    <span class="brand-rule"></span>
-    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px; width:auto;">
-  </a>
-  <div class="navlinks navlink">
-    <a class="u" href="shop.html">Shop</a>
-    <a class="u" href="story.html">Our Story</a>
-    <a class="u" href="index.html#sourcing">Sourcing</a>
-    <a class="u" href="recipes.html">Recipes</a>
-    <a class="u" href="wholesale.html">Wholesale</a>
+<div class="nav-outer">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">
+        <img src="assets/mark-ink.png" alt="" style="height:40px; width:40px;">
+        <img src="assets/wordmark-ink.png" alt="Bacanas" style="height:15px; width:auto;">
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="shop.html">Shop</a>
+        <a href="story.html">Our Story</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="wholesale.html">Wholesale</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-right">
+        <button type="button" class="btn btn-terra btn-sm" data-basket-count onclick="openBasket()">Basket (0)</button>
+        <button type="button" class="nav-burger" aria-label="Open menu" onclick="toggleMenu(true)">Menu</button>
+      </div>
+    </nav>
   </div>
-  <div style="display:flex; align-items:center; gap:22px;">
-    <button type="button" class="nav-basket navlink" data-basket-count onclick="openBasket()">Basket (0)</button>
-    <button type="button" class="nav-burger navlink" aria-label="Open menu" onclick="toggleMenu(true)">Menu</button>
-  </div>
-</nav>
+</div>
 
 <div class="menu-drawer" id="menu-drawer">
-  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px;">
-    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px;">
-    <button type="button" class="nav-burger navlink" style="display:block;" onclick="toggleMenu(false)">Close</button>
+  <div class="wrap" style="padding:0;">
+    <div class="menu-head">
+      <img src="assets/wordmark-ink.png" alt="Bacanas" style="height:15px;">
+      <button type="button" class="nav-burger" style="display:block;" onclick="toggleMenu(false)">Close</button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="shop.html">Shop</a>
+      <a href="story.html">Our Story</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="wholesale.html">Wholesale</a>
+      <a href="contact.html">Contact</a>
+      <a href="boutique.html">Boutique</a>
+    </nav>
   </div>
-  <a href="shop.html">Shop</a>
-  <a href="story.html">Our Story</a>
-  <a href="index.html#sourcing">Sourcing</a>
-  <a href="recipes.html">Recipes</a>
-  <a href="wholesale.html">Wholesale</a>
-  <a href="contact.html">Contact</a>
 </div>
 
-<header class="page-head" style="border-bottom:2px solid var(--cream);">
-  <h1 class="kicker" style="margin-bottom:20px;">Recipes</h1>
-  <p class="display">Not just for steak.</p>
-  <p class="lead" style="color:var(--n400); max-width:52ch; margin-top:18px;">How an Argentinian actually eats chimichurri: on eggs, on potatoes, on toast, and — yes — on everything that comes off the fire.</p>
+<header class="wrap page-head">
+  <div class="kicker">Recipes</div>
+  <h1 class="display">Not just for steak.</h1>
+  <p class="lede">How an Argentinian actually eats chimichurri: on eggs, on potatoes, on toast, and yes, on everything that comes off the fire.</p>
 </header>
 
-<section class="ground-cream on-cream" style="border-bottom:2px solid var(--ink);">
-  <div class="cols-3" style="border-top:0;">
-    <a href="chimichurri-eggs-on-toast.html" class="u" style="display:block; padding:36px 32px 44px; border-right:2px solid var(--n300); text-decoration:none;">
-      <div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:14px;">Two ingredients you already have</div>
-      <h3 style="font-size:25px; letter-spacing:-0.02em; margin-bottom:10px;">Chimichurri eggs on toast</h3>
-      <p style="font-size:14px; line-height:1.7; color:var(--n700); margin:0;">The fastest argument for keeping a jar in the fridge. This is how chimichurri gets used on a Tuesday, not just at the weekend asado.</p>
-      <div class="navlink" style="margin-top:18px;">Read the recipe →</div>
-    </a>
-    <a href="asado-steak-the-argentine-way.html" class="u" style="display:block; padding:36px 32px 44px; border-right:2px solid var(--n300); text-decoration:none;">
-      <div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:14px;">25 minutes plus a proper rest</div>
-      <h3 style="font-size:25px; letter-spacing:-0.02em; margin-bottom:10px;">Asado steak, the Argentine way</h3>
-      <p style="font-size:14px; line-height:1.7; color:var(--n700); margin:0;">In Argentina the sauce never goes on the fire — it goes on the steak while it rests. Salt, fire, patience, chimichurri. That's the whole recipe.</p>
-      <div class="navlink" style="margin-top:18px;">Read the recipe →</div>
-    </a>
-    <a href="roast-potatoes-with-chimichurri.html" class="u" style="display:block; padding:36px 32px 44px; border-right:2px solid var(--n300); text-decoration:none;">
-      <div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:14px;">50 minutes, mostly oven</div>
-      <h3 style="font-size:25px; letter-spacing:-0.02em; margin-bottom:10px;">Roast potatoes with chimichurri</h3>
-      <p style="font-size:14px; line-height:1.7; color:var(--n700); margin:0;">Crisp roast potatoes tossed in chimichurri the moment they leave the oven. Once you've done this you will not go back to plain.</p>
-      <div class="navlink" style="margin-top:18px;">Read the recipe →</div>
-    </a>
+<section class="wrap" style="padding-bottom:60px;">
+  <div class="cards cards-3">
+    <article class="card">
+      <a href="chimichurri-eggs-on-toast.html"><div class="ph" style="height:180px; border:0; border-bottom:1px solid var(--line); background:var(--panel);">Photography to shoot</div></a>
+      <div class="card-body">
+        <div class="meta">Ten minutes</div>
+        <h3><a href="chimichurri-eggs-on-toast.html">Chimichurri eggs on toast</a></h3>
+        <p>The fastest argument for keeping a jar in the fridge. This is how chimichurri gets used on a Tuesday, not just at the weekend asado.</p>
+        <div class="card-foot"><a class="link-terra" href="chimichurri-eggs-on-toast.html">Read the recipe →</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="asado-steak-the-argentine-way.html"><div class="ph" style="height:180px; border:0; border-bottom:1px solid var(--line); background:var(--panel);">Photography to shoot</div></a>
+      <div class="card-body">
+        <div class="meta">The main event</div>
+        <h3><a href="asado-steak-the-argentine-way.html">Asado steak, the Argentine way</a></h3>
+        <p>In Argentina the sauce never goes on the fire, it goes on the steak while it rests. Salt, fire, patience, chimichurri. That's the whole recipe.</p>
+        <div class="card-foot"><a class="link-terra" href="asado-steak-the-argentine-way.html">Read the recipe →</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <a href="roast-potatoes-with-chimichurri.html"><div class="ph" style="height:180px; border:0; border-bottom:1px solid var(--line); background:var(--panel);">Photography to shoot</div></a>
+      <div class="card-body">
+        <div class="meta">Sunday's supporting act</div>
+        <h3><a href="roast-potatoes-with-chimichurri.html">Roast potatoes with chimichurri</a></h3>
+        <p>Crisp roast potatoes tossed in chimichurri the moment they leave the oven. Once you've done this you will not go back to plain.</p>
+        <div class="card-foot"><a class="link-terra" href="roast-potatoes-with-chimichurri.html">Read the recipe →</a></div>
+      </div>
+    </article>
 
-  </div>
-  <div class="cols-3" style="border-top:2px solid var(--n300);">
-    <div style="padding:36px 32px 44px; border-right:2px solid var(--n300);"><div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:14px;">Placeholder · to write</div><h3 style="font-size:25px; letter-spacing:-0.02em; color:var(--n500); margin:0;">Chimichurri cheese toastie</h3></div>
-    <div style="padding:36px 32px 44px; border-right:2px solid var(--n300);"><div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:14px;">Placeholder · to write</div><h3 style="font-size:25px; letter-spacing:-0.02em; color:var(--n500); margin:0;">Halloumi with Chilli Churri</h3></div>
-    <div style="padding:36px 32px 44px; border-right:2px solid var(--n300);"><div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:14px;">Placeholder · to write</div><h3 style="font-size:25px; letter-spacing:-0.02em; color:var(--n500); margin:0;">Chimichurri roast chicken</h3></div>
-    <div style="padding:36px 32px 44px; border-right:2px solid var(--n300);"><div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:14px;">Placeholder · to write</div><h3 style="font-size:25px; letter-spacing:-0.02em; color:var(--n500); margin:0;">A picada board, properly</h3></div>
-    <div style="padding:36px 32px 44px; border-right:2px solid var(--n300);"><div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:14px;">Placeholder · to write</div><h3 style="font-size:25px; letter-spacing:-0.02em; color:var(--n500); margin:0;">Provoleta at home</h3></div>
-    <div style="padding:36px 32px 44px; border-right:2px solid var(--n300);"><div class="micro" style="letter-spacing:0.2em; color:var(--n600); margin-bottom:14px;">Placeholder · to write</div><h3 style="font-size:25px; letter-spacing:-0.02em; color:var(--n500); margin:0;">Chimichurri butter for corn</h3></div>
   </div>
 </section>
 
-<!-- Footer -->
+<section class="wrap" style="padding-bottom:84px;">
+  <div class="section-head">
+    <div>
+      <div class="kicker kicker-green">Coming next</div>
+      <h2 class="h3" style="margin-top:10px;">Written and photographed after launch</h2>
+    </div>
+  </div>
+  <div class="cards cards-3">
+    <div class="card" style="opacity:0.7;"><div class="card-body"><div class="meta" style="color:var(--softer);">Placeholder · to write</div><h3 style="color:var(--softer);">Chimichurri cheese toastie</h3></div></div>
+    <div class="card" style="opacity:0.7;"><div class="card-body"><div class="meta" style="color:var(--softer);">Placeholder · to write</div><h3 style="color:var(--softer);">Halloumi with Chilli Churri</h3></div></div>
+    <div class="card" style="opacity:0.7;"><div class="card-body"><div class="meta" style="color:var(--softer);">Placeholder · to write</div><h3 style="color:var(--softer);">Chimichurri roast chicken</h3></div></div>
+    <div class="card" style="opacity:0.7;"><div class="card-body"><div class="meta" style="color:var(--softer);">Placeholder · to write</div><h3 style="color:var(--softer);">A picada board, properly</h3></div></div>
+    <div class="card" style="opacity:0.7;"><div class="card-body"><div class="meta" style="color:var(--softer);">Placeholder · to write</div><h3 style="color:var(--softer);">Provoleta at home</h3></div></div>
+    <div class="card" style="opacity:0.7;"><div class="card-body"><div class="meta" style="color:var(--softer);">Placeholder · to write</div><h3 style="color:var(--softer);">Chimichurri butter for corn</h3></div></div>
+  </div>
+</section>
+
 <footer class="footer">
-  <div>
-    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:22px; width:auto; margin-bottom:18px;">
-    <p style="font-size:13px; line-height:1.75; color:var(--n500); max-width:30ch;">Specialty food and delicacies. Born in Argentina, made in the UK. Hertfordshire, England.</p>
-  </div>
-  <div class="footer-col">
-    <div class="footer-h">Shop</div>
-    <a class="u" href="product-chimi-churri.html">Chimi Churri</a>
-    <a class="u" href="product-chilli-churri.html">Chilli Churri</a>
-    <a class="u" href="product-aubergines-escabeche.html">Escabeche</a>
-    <a class="u" href="product-gift-box.html">Gift box</a>
-    <a class="u" href="boutique.html">Boutique</a>
-  </div>
-  <div class="footer-col">
-    <div class="footer-h">Bacanas</div>
-    <a class="u" href="story.html">Our story</a>
-    <a class="u" href="recipes.html">Recipes</a>
-    <a class="u" href="wholesale.html">Wholesale</a>
-    <a class="u" href="contact.html">Contact</a>
-  </div>
-  <div class="footer-col">
-    <div class="footer-h">Follow</div>
-    <a class="u" href="https://www.instagram.com/bacanasuk" rel="noopener">Instagram</a>
-    <a class="u" href="https://www.facebook.com/bacanasuk" rel="noopener">Facebook</a>
-    <a class="u" href="contact.html">WhatsApp</a>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/wordmark-ink.png" alt="Bacanas" style="height:18px; width:auto; margin-bottom:16px;">
+        <p style="font-size:14.5px; line-height:1.7; color:var(--soft); max-width:32ch;">Specialty food and delicacies. Born in Argentina, made in the UK. Hertfordshire, England.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-h">Shop</div>
+        <a href="product-chimi-churri.html">Chimi Churri</a>
+        <a href="product-chilli-churri.html">Chilli Churri</a>
+        <a href="product-aubergines-escabeche.html">Escabeche</a>
+        <a href="product-gift-box.html">Gift box</a>
+        <a href="boutique.html">Boutique</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-h">Bacanas</div>
+        <a href="story.html">Our story</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="wholesale.html">Wholesale</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-h">Follow</div>
+        <a href="https://www.instagram.com/bacanasuk" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/bacanasuk" rel="noopener">Facebook</a>
+        <a href="contact.html">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>© 2026 Bacanas. All rights reserved.</span>
+      <span>Great Taste 2021 ★ &nbsp;·&nbsp; NCASS member</span>
+    </div>
   </div>
 </footer>
 
-<!-- Basket drawer -->
 <div class="drawer-backdrop" id="drawer-backdrop" onclick="closeBasket()"></div>
 <aside class="drawer" id="basket-drawer" aria-label="Basket">
   <div class="drawer-head">
-    <span class="navlink" data-basket-count>Basket (0)</span>
-    <button type="button" class="nav-basket navlink" onclick="closeBasket()">Close</button>
+    <b data-basket-title>Your basket</b>
+    <button type="button" class="drawer-close" onclick="closeBasket()">Close</button>
   </div>
   <div class="drawer-body" id="drawer-lines"></div>
   <div class="drawer-foot" id="drawer-foot"></div>

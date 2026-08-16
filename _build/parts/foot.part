@@ -1,38 +1,44 @@
-<!-- Footer -->
 <footer class="footer">
-  <div>
-    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:22px; width:auto; margin-bottom:18px;">
-    <p style="font-size:13px; line-height:1.75; color:var(--n500); max-width:30ch;">Specialty food and delicacies. Born in Argentina, made in the UK. Hertfordshire, England.</p>
-  </div>
-  <div class="footer-col">
-    <div class="footer-h">Shop</div>
-    <a class="u" href="product-chimi-churri.html">Chimi Churri</a>
-    <a class="u" href="product-chilli-churri.html">Chilli Churri</a>
-    <a class="u" href="product-aubergines-escabeche.html">Escabeche</a>
-    <a class="u" href="product-gift-box.html">Gift box</a>
-    <a class="u" href="boutique.html">Boutique</a>
-  </div>
-  <div class="footer-col">
-    <div class="footer-h">Bacanas</div>
-    <a class="u" href="story.html">Our story</a>
-    <a class="u" href="recipes.html">Recipes</a>
-    <a class="u" href="wholesale.html">Wholesale</a>
-    <a class="u" href="contact.html">Contact</a>
-  </div>
-  <div class="footer-col">
-    <div class="footer-h">Follow</div>
-    <a class="u" href="https://www.instagram.com/bacanasuk" rel="noopener">Instagram</a>
-    <a class="u" href="https://www.facebook.com/bacanasuk" rel="noopener">Facebook</a>
-    <a class="u" href="contact.html">WhatsApp</a>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/wordmark-ink.png" alt="Bacanas" style="height:18px; width:auto; margin-bottom:16px;">
+        <p style="font-size:14.5px; line-height:1.7; color:var(--soft); max-width:32ch;">Specialty food and delicacies. Born in Argentina, made in the UK. Hertfordshire, England.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-h">Shop</div>
+        <a href="product-chimi-churri.html">Chimi Churri</a>
+        <a href="product-chilli-churri.html">Chilli Churri</a>
+        <a href="product-aubergines-escabeche.html">Escabeche</a>
+        <a href="product-gift-box.html">Gift box</a>
+        <a href="boutique.html">Boutique</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-h">Bacanas</div>
+        <a href="story.html">Our story</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="wholesale.html">Wholesale</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-h">Follow</div>
+        <a href="https://www.instagram.com/bacanasuk" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/bacanasuk" rel="noopener">Facebook</a>
+        <a href="contact.html">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>© 2026 Bacanas. All rights reserved.</span>
+      <span>Great Taste 2021 ★ &nbsp;·&nbsp; NCASS member</span>
+    </div>
   </div>
 </footer>
 
-<!-- Basket drawer -->
 <div class="drawer-backdrop" id="drawer-backdrop" onclick="closeBasket()"></div>
 <aside class="drawer" id="basket-drawer" aria-label="Basket">
   <div class="drawer-head">
-    <span class="navlink" data-basket-count>Basket (0)</span>
-    <button type="button" class="nav-basket navlink" onclick="closeBasket()">Close</button>
+    <b data-basket-title>Your basket</b>
+    <button type="button" class="drawer-close" onclick="closeBasket()">Close</button>
   </div>
   <div class="drawer-body" id="drawer-lines"></div>
   <div class="drawer-foot" id="drawer-foot"></div>

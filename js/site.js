@@ -1,5 +1,5 @@
 /* Bacanas — basket, drawer and nav behaviour. Client-side only (demo build):
-   the production site puts this on Shopify — see README. */
+   the production site puts this on Shopify, see README. */
 
 const PRODUCTS = {
   'chimi-churri': {
@@ -21,6 +21,7 @@ const PRODUCTS = {
 };
 
 const FREE_DELIVERY = 30;
+const DELIVERY_RATE = 3.95;
 const DISCOUNT_CODE = 'PRIMERJAR10'; // issued by the newsletter sign-up (demo)
 
 const Basket = {
@@ -54,37 +55,33 @@ const gbp = n => '£' + n.toFixed(2);
 
 /* ── drawer ─────────────────────────────────────────────────────── */
 
-function drawerEls() {
-  return {
-    drawer: document.getElementById('basket-drawer'),
-    backdrop: document.getElementById('drawer-backdrop'),
-    lines: document.getElementById('drawer-lines'),
-    foot: document.getElementById('drawer-foot')
-  };
-}
-
 function openBasket() {
-  const { drawer, backdrop } = drawerEls();
+  const drawer = document.getElementById('basket-drawer');
   if (!drawer) return;
   renderBasket();
   drawer.classList.add('open');
-  backdrop.classList.add('open');
+  document.getElementById('drawer-backdrop').classList.add('open');
   drawer.querySelector('button, a')?.focus();
 }
 
 function closeBasket() {
-  const { drawer, backdrop } = drawerEls();
+  const drawer = document.getElementById('basket-drawer');
   if (!drawer) return;
   drawer.classList.remove('open');
-  backdrop.classList.remove('open');
+  document.getElementById('drawer-backdrop').classList.remove('open');
 }
 
 function renderBasket() {
+  const count = Basket.count();
   document.querySelectorAll('[data-basket-count]').forEach(el => {
-    el.textContent = 'Basket (' + Basket.count() + ')';
+    el.textContent = 'Basket (' + count + ')';
+  });
+  document.querySelectorAll('[data-basket-title]').forEach(el => {
+    el.textContent = count ? 'Your basket (' + count + ')' : 'Your basket';
   });
 
-  const { lines, foot } = drawerEls();
+  const lines = document.getElementById('drawer-lines');
+  const foot = document.getElementById('drawer-foot');
   if (!lines) return;
 
   const b = Basket.read();
@@ -92,8 +89,9 @@ function renderBasket() {
 
   if (!ids.length) {
     lines.innerHTML =
-      '<p style="padding:28px 24px; color:var(--n500); font-size:14px;">Your basket is empty.</p>' +
-      '<div style="padding:0 24px;"><a class="btn btn-cream" href="shop.html">Shop the sauces</a></div>';
+      '<div style="padding:36px 24px;">' +
+      '<p style="color:var(--soft); font-size:15px; margin-bottom:20px;">Your basket is empty.</p>' +
+      '<a class="btn btn-terra" href="shop.html">Shop the sauces</a></div>';
     foot.innerHTML = '';
     return;
   }
@@ -101,10 +99,10 @@ function renderBasket() {
   lines.innerHTML = ids.map(id => {
     const p = PRODUCTS[id], q = b[id];
     return `<div class="drawer-line">
-      <img src="${p.img}" alt="${p.title}">
+      <a href="${p.url}"><img src="${p.img}" alt="${p.title}"></a>
       <div>
-        <div style="font-weight:800; font-size:16px; letter-spacing:-0.01em;">${p.title}</div>
-        <div style="font-size:13px; color:var(--n400); margin:2px 0 10px;">${gbp(p.price)}</div>
+        <div style="font-weight:700; font-size:16px; letter-spacing:-0.02em;">${p.title}</div>
+        <div style="font-size:14px; color:var(--soft); margin:2px 0 10px;">${gbp(p.price)}</div>
         <div style="display:flex; align-items:center; gap:14px;">
           <div class="qty">
             <button type="button" aria-label="Decrease quantity of ${p.title}" onclick="Basket.set('${id}', ${q - 1})">−</button>
@@ -114,7 +112,7 @@ function renderBasket() {
           <button type="button" class="line-remove" onclick="Basket.set('${id}', 0)">Remove</button>
         </div>
       </div>
-      <div style="font-weight:800; font-size:16px;">${gbp(p.price * q)}</div>
+      <div style="font-weight:700; font-size:16px;">${gbp(p.price * q)}</div>
     </div>`;
   }).join('');
 
@@ -122,17 +120,17 @@ function renderBasket() {
   const toFree = Math.max(0, FREE_DELIVERY - sub);
   const pct = Math.min(100, (sub / FREE_DELIVERY) * 100);
   foot.innerHTML = `
-    <div class="micro" style="color:var(--n500);">${
+    <div style="font-size:13.5px; color:var(--soft);">${
       toFree > 0
-        ? gbp(toFree) + ' to free UK delivery'
-        : 'Free UK delivery unlocked'
+        ? '<b style="color:var(--ink);">' + gbp(toFree) + '</b> to free UK delivery'
+        : '<b style="color:var(--green);">Free UK delivery unlocked</b>'
     }</div>
-    <div class="ship-rule"><div style="width:${pct}%"></div></div>
+    <div class="ship-track"><div style="width:${pct}%"></div></div>
     <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:16px;">
-      <span class="navlink">Subtotal</span>
-      <span style="font-weight:800; font-size:22px;">${gbp(sub)}</span>
+      <span style="font-weight:600;">Subtotal</span>
+      <span style="font-weight:700; font-size:22px; letter-spacing:-0.02em;">${gbp(sub)}</span>
     </div>
-    <a class="btn btn-cream btn-block" href="checkout.html">Checkout</a>`;
+    <a class="btn btn-terra btn-block" href="checkout.html">Checkout</a>`;
 }
 
 /* ── add-to-basket + toast ──────────────────────────────────────── */
@@ -164,16 +162,23 @@ function newsletterSignup(e) {
   const email = form.querySelector('input[type="email"]');
   if (!email.value || !email.checkValidity()) { email.reportValidity(); return; }
   form.innerHTML =
-    '<p style="font-size:14px; line-height:1.7; margin:0;">' +
-    'Thank you — your ten per cent code is <strong style="letter-spacing:0.08em;">' + DISCOUNT_CODE + '</strong>. ' +
-    'Use it at checkout on your first order.' +
-    '<br><span class="micro" style="color:var(--n500);">Demo build — on the live site this is emailed as a single-use code.</span></p>';
+    '<div class="note note-green" style="width:100%;">' +
+    'Thank you. Your ten per cent code is <strong style="color:var(--ink); letter-spacing:0.06em;">' + DISCOUNT_CODE + '</strong>, ' +
+    'use it at checkout on your first order.<br>' +
+    '<span style="font-size:13px; color:var(--softer);">Demo build: on the live site this is emailed as a single-use code.</span></div>';
 }
 
 /* ── boot ───────────────────────────────────────────────────────── */
 
 document.addEventListener('DOMContentLoaded', () => {
   renderBasket();
+
+  // mark the current page in the nav
+  const here = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('#nav-links a').forEach(a => {
+    if (a.getAttribute('href') === here) a.setAttribute('aria-current', 'page');
+  });
+
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') { closeBasket(); toggleMenu(false); }
   });

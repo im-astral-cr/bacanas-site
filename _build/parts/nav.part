@@ -1,37 +1,40 @@
-<div class="annbar">
-  <span>Specialty food &amp; delicacies</span>
-  <span>Great Taste 2021</span>
-  <span>Free UK delivery over £30</span>
+<div class="topbar">Great Taste 2021 ★ &nbsp;·&nbsp; Free UK delivery over £30 &nbsp;·&nbsp; Made in small batches in Hertfordshire</div>
+
+<div class="nav-outer">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">
+        <img src="assets/mark-ink.png" alt="" style="height:40px; width:40px;">
+        <img src="assets/wordmark-ink.png" alt="Bacanas" style="height:15px; width:auto;">
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="shop.html">Shop</a>
+        <a href="story.html">Our Story</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="wholesale.html">Wholesale</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-right">
+        <button type="button" class="btn btn-terra btn-sm" data-basket-count onclick="openBasket()">Basket (0)</button>
+        <button type="button" class="nav-burger" aria-label="Open menu" onclick="toggleMenu(true)">Menu</button>
+      </div>
+    </nav>
+  </div>
 </div>
 
-<nav class="nav" aria-label="Main">
-  <a href="index.html" class="brand">
-    <img src="assets/mark-cream.png" alt="" style="height:34px; width:34px;">
-    <span class="brand-rule"></span>
-    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px; width:auto;">
-  </a>
-  <div class="navlinks navlink">
-    <a class="u" href="shop.html">Shop</a>
-    <a class="u" href="story.html">Our Story</a>
-    <a class="u" href="index.html#sourcing">Sourcing</a>
-    <a class="u" href="recipes.html">Recipes</a>
-    <a class="u" href="wholesale.html">Wholesale</a>
-  </div>
-  <div style="display:flex; align-items:center; gap:22px;">
-    <button type="button" class="nav-basket navlink" data-basket-count onclick="openBasket()">Basket (0)</button>
-    <button type="button" class="nav-burger navlink" aria-label="Open menu" onclick="toggleMenu(true)">Menu</button>
-  </div>
-</nav>
-
 <div class="menu-drawer" id="menu-drawer">
-  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px;">
-    <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px;">
-    <button type="button" class="nav-burger navlink" style="display:block;" onclick="toggleMenu(false)">Close</button>
+  <div class="wrap" style="padding:0;">
+    <div class="menu-head">
+      <img src="assets/wordmark-ink.png" alt="Bacanas" style="height:15px;">
+      <button type="button" class="nav-burger" style="display:block;" onclick="toggleMenu(false)">Close</button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="shop.html">Shop</a>
+      <a href="story.html">Our Story</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="wholesale.html">Wholesale</a>
+      <a href="contact.html">Contact</a>
+      <a href="boutique.html">Boutique</a>
+    </nav>
   </div>
-  <a href="shop.html">Shop</a>
-  <a href="story.html">Our Story</a>
-  <a href="index.html#sourcing">Sourcing</a>
-  <a href="recipes.html">Recipes</a>
-  <a href="wholesale.html">Wholesale</a>
-  <a href="contact.html">Contact</a>
 </div>
