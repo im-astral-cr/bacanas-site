@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bacanas — Private preview</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="assets/mark-ink.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<main style="min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:40px; text-align:left;">
+  <div style="width:min(420px, 100%);">
+    <div style="display:flex; align-items:center; gap:16px; margin-bottom:44px;">
+      <img src="assets/mark-cream.png" alt="" style="height:34px; width:34px;">
+      <span class="brand-rule"></span>
+      <img src="assets/wordmark-cream.png" alt="Bacanas" style="height:13px; width:auto;">
+    </div>
+    <div class="micro" style="letter-spacing:0.24em; color:var(--n500); margin-bottom:16px;">Private preview</div>
+    <h1 style="font-size:30px; letter-spacing:-0.03em; margin-bottom:14px;">This site is in review.</h1>
+    <p style="font-size:14px; line-height:1.75; color:var(--n400); margin-bottom:30px;">Enter the passphrase you were given to continue.</p>
+    <form onsubmit="unlock(event)" style="display:flex; gap:12px;">
+      <label for="gate-pass" style="position:absolute; left:-9999px;">Passphrase</label>
+      <input class="input" type="password" id="gate-pass" placeholder="Passphrase" autocomplete="off" autofocus style="flex:1;">
+      <button type="submit" class="btn btn-cream" style="padding:15px 22px;">Enter</button>
+    </form>
+    <p class="micro" id="gate-msg" style="color:var(--n500); margin-top:16px; min-height:14px;"></p>
+  </div>
+</main>
+<script>
+const GATE_HASH = 'a40562fbf6fcf1e40a2e079a28b0bffff21d4353d1cb4ac401d12286a60e5788';
+async function sha256hex(s) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+async function unlock(e) {
+  e.preventDefault();
+  const v = document.getElementById('gate-pass').value.trim().toLowerCase();
+  const h = await sha256hex(v);
+  if (h === GATE_HASH) {
+    try { sessionStorage.setItem('bacanas-gate', GATE_HASH); } catch {}
+    let to = new URLSearchParams(location.search).get('to') || 'index.html';
+    if (!/^[a-z0-9-]+\.html$/.test(to)) to = 'index.html';
+    location.replace(to);
+  } else {
+    document.getElementById('gate-msg').textContent = 'That passphrase isn’t right — check with Clive.';
+  }
+}
+</script>
+</body>
+</html>
