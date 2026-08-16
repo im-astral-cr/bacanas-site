@@ -9,17 +9,10 @@ Passphrase `betsy22` on entry (homepage only, see "Gate" below).
 
 ## Design direction
 
-Redesigned from the original ink-and-cream handoff after review. Comps that
-led here are kept in `comps/` for the record:
-
-| Comp | Direction |
-|---|---|
-| `comps/a-market-table.html` | Warm cream, serif headlines (superseded) |
-| `comps/b-verde.html` | Green hero block, gold accent |
-| `comps/c-full-table.html` | Full-bleed photography hero |
-| `comps/a1-clean.html` | **Chosen.** White ground, DM Sans, no serif |
-| `comps/a2-classic.html` | White ground, Playfair + Inter |
-| `comps/a3-editorial.html` | White ground, Instrument Serif + Work Sans |
+Redesigned from the original ink-and-cream handoff after review. The design
+chosen was the "A1 Clean" comp, which this site now is; the six exploration
+comps have been deleted and live only in git history (see the commits of
+16 Aug 2026 if one is ever needed again).
 
 Tokens live at the top of `css/site.css`. Swapping the type system is a
 two-line change there (`--font` plus the Google Fonts import).
@@ -77,7 +70,6 @@ index.html …            16 flat pages, no build step needed to host
 css/site.css            tokens and components
 js/site.js              products, basket, drawer, newsletter
 assets/                 photography, brand marks, badges
-comps/                  design comps kept for the record
 _build/pages/           page sources (with <!--NAV--> / <!--FOOT--> markers)
 _build/parts/           shared nav and footer
 _build/gen_*.py         product and recipe page generators
