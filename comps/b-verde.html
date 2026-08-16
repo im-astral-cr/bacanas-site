@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comp B — Verde · Bacanas</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="../assets/mark-ink.png">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Karla:wght@400;500;700&display=swap');
+
+:root {
+  --paper: #f7f3e8;
+  --cream: #efe8d5;
+  --ink: #26301a;
+  --soft: #66604e;
+  --green: #3c4c24;
+  --green-mid: #55692f;
+  --green-pale: #dbe0c4;
+  --terra: #c25c31;
+  --gold: #d9a441;
+  --serif: "Fraunces", Georgia, serif;
+  --sans: "Karla", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: #2c2a20; font-family: var(--sans); font-size: 16px; line-height: 1.6; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; margin: 0; }
+.wrap { max-width: 1220px; margin: 0 auto; padding: 0 32px; }
+.btn { display: inline-flex; align-items: center; text-decoration: none; cursor: pointer; font-weight: 700; font-size: 15px; padding: 14px 28px; border-radius: 12px; border: 0; font-family: var(--sans); }
+.btn-terra { background: var(--terra); color: #fff; }
+.btn-terra:hover { background: #a84a23; }
+.btn-cream-o { background: transparent; border: 2px solid rgba(247,243,232,0.55); color: var(--paper); padding: 12px 26px; }
+.btn-cream-o:hover { background: rgba(247,243,232,0.12); }
+
+/* nav on green */
+.head { background: var(--green); color: var(--paper); }
+.topline { text-align: center; font-size: 13px; letter-spacing: 0.08em; padding: 9px; background: var(--ink); color: #d8d4c0; }
+.nav { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; }
+.nav-links { display: flex; gap: 30px; font-size: 15px; font-weight: 500; }
+.nav-links a { text-decoration: none; opacity: 0.9; }
+.nav-links a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; }
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand img { filter: none; }
+
+/* hero on green */
+.hero { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; padding: 56px 0 0; }
+.hero h1 { font-size: clamp(46px, 5vw, 74px); line-height: 1.02; letter-spacing: -0.015em; }
+.hero h1 .accent { color: var(--gold); font-style: italic; }
+.hero .lede { font-size: 18px; color: #d5d6bd; max-width: 44ch; margin: 24px 0 34px; }
+.hero-photo { align-self: end; }
+.hero-photo img { border-radius: 24px 24px 0 0; height: 520px; width: 100%; object-fit: cover; object-position: 55% 45%; }
+.hero-eyebrow { display: inline-flex; align-items: center; gap: 10px; background: rgba(0,0,0,0.18); border-radius: 999px; padding: 8px 18px; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #e4e0c6; }
+
+/* ticker */
+.ticker { background: var(--gold); color: var(--ink); overflow: hidden; padding: 12px 0; font-weight: 700; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; }
+.ticker-track { display: flex; width: max-content; animation: tick 40s linear infinite; }
+.ticker-track span { padding-right: 48px; white-space: nowrap; }
+@keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } }
+
+/* products */
+.section { padding: 84px 0; }
+.kicker { font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--green-mid); }
+.section h2 { font-size: 42px; margin-top: 10px; }
+.rows { margin-top: 40px; display: flex; flex-direction: column; gap: 18px; }
+.p-row { display: grid; grid-template-columns: 150px 1fr auto auto; gap: 28px; align-items: center; background: #fffcf3; border: 1px solid #e6ddc6; border-radius: 20px; padding: 18px 28px 18px 18px; }
+.p-row img { width: 150px; height: 130px; object-fit: cover; border-radius: 14px; }
+.p-row h3 { font-size: 26px; margin-bottom: 4px; }
+.p-row .meta { display: inline-block; background: var(--green-pale); color: var(--green); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; border-radius: 999px; padding: 4px 12px; margin-bottom: 8px; }
+.p-row p { margin: 0; color: var(--soft); font-size: 15px; max-width: 52ch; }
+.p-row .price { font-family: var(--serif); font-size: 28px; font-weight: 600; color: var(--ink); }
+.p-row .add { background: var(--green); color: var(--paper); border: 0; border-radius: 12px; padding: 13px 22px; font-weight: 700; font-size: 14.5px; cursor: pointer; }
+.p-row .add:hover { background: var(--ink); }
+
+/* founder split */
+.founder { background: var(--cream); }
+.founder-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 64px; align-items: center; padding: 84px 0; }
+.f-photo { background: #d9d2ba; border-radius: 24px; min-height: 460px; position: relative; }
+.f-photo .note { position: absolute; inset: 22px; border: 2px dashed #b3a884; border-radius: 16px; display: flex; align-items: flex-end; padding: 18px; font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: #8f8460; }
+.founder blockquote { font-family: var(--serif); font-size: clamp(26px, 2.6vw, 36px); font-style: italic; line-height: 1.32; margin: 20px 0 26px; color: var(--ink); }
+.founder .body { color: var(--soft); max-width: 54ch; }
+.sig { display: flex; align-items: center; gap: 14px; margin-top: 28px; }
+.sig img { width: 46px; height: 46px; }
+.sig b { font-family: var(--serif); font-size: 19px; display: block; color: var(--ink); }
+.sig span { font-size: 13px; color: var(--soft); }
+
+/* sourcing on green */
+.sourcing { background: var(--green); color: var(--paper); }
+.sourcing .kicker { color: var(--gold); }
+.sourcing h2 { color: var(--paper); }
+.s-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 40px; }
+.s-card { background: rgba(0,0,0,0.16); border-radius: 20px; padding: 30px; }
+.s-card img { height: 88px; width: auto; margin-bottom: 18px; border-radius: 10px; }
+.s-card .ph { height: 88px; border: 2px dashed rgba(247,243,232,0.4); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(247,243,232,0.7); margin-bottom: 18px; }
+.s-card .where { font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: 8px; }
+.s-card h3 { font-size: 22px; margin-bottom: 8px; }
+.s-card p { margin: 0; font-size: 14.5px; color: #d5d6bd; }
+
+/* newsletter + footer */
+.newsletter { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; padding: 64px 0; }
+.newsletter h2 { font-size: 34px; }
+.newsletter p { color: var(--soft); margin: 8px 0 0; }
+.nl-form { display: flex; gap: 10px; }
+.nl-form input { border: 2px solid #d8cdae; background: #fffcf3; border-radius: 12px; padding: 14px 20px; font-family: var(--sans); font-size: 15px; min-width: 280px; }
+footer { background: var(--ink); color: #b9b5a0; font-size: 14px; padding: 40px 0; }
+.foot-row { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: center; }
+
+.comp-tag { position: fixed; right: 18px; bottom: 18px; z-index: 99; background: #2c2a20; color: var(--paper); border-radius: 999px; padding: 10px 18px; font-size: 13px; font-weight: 700; display: flex; gap: 14px; align-items: center; }
+.comp-tag a { color: #cfc6ae; text-decoration: none; }
+.comp-tag a:hover { color: #fff; }
+
+@media (max-width: 900px) {
+  .hero, .founder-grid { grid-template-columns: 1fr; }
+  .hero-photo img { height: 340px; border-radius: 24px; }
+  .p-row { grid-template-columns: 110px 1fr; }
+  .p-row .price, .p-row .add { grid-column: 2; justify-self: start; }
+  .s-grid { grid-template-columns: 1fr; }
+  .newsletter { grid-template-columns: 1fr; }
+  .nav-links { display: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="topline">Free UK delivery over £30</div>
+
+<div class="head">
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="#">
+        <img src="../assets/mark-cream.png" alt="" style="height:40px; width:40px;">
+        <img src="../assets/wordmark-cream.png" alt="Bacanas" style="height:15px; width:auto;">
+      </a>
+      <div class="nav-links">
+        <a href="#">Shop</a><a href="#">Our Story</a><a href="#">Recipes</a><a href="#">Wholesale</a><a href="#">Contact</a>
+      </div>
+      <a class="btn btn-terra" style="padding:11px 20px; font-size:14px;" href="#">Basket (0)</a>
+    </nav>
+  </div>
+  <div class="wrap">
+    <div class="hero">
+      <div style="padding-bottom:64px;">
+        <span class="hero-eyebrow">Est. Rosario, Argentina · Made in Hertfordshire</span>
+        <h1 style="margin-top:22px;">The <span class="accent">genuinely Argentine</span> chimichurri.</h1>
+        <p class="lede">Betsabe's family recipe from her Sunday asados — small batches, Patagonian sea salt, Isle of Wight garlic, nothing artificial. Great Taste 2021.</p>
+        <div style="display:flex; gap:14px; flex-wrap:wrap;">
+          <a class="btn btn-terra" href="#">Shop the sauces</a>
+          <a class="btn btn-cream-o" href="#">Meet Betsabe</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="../assets/jar-chimichurri.jpg" alt="Chimi Churri jar on slate with parsley, garlic and salt">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Familia · Asado · Chimichurri — Patagonian sea salt — Isle of Wight garlic — Great Taste 2021 — Not South American-inspired. Argentine. —</span>
+    <span>Familia · Asado · Chimichurri — Patagonian sea salt — Isle of Wight garlic — Great Taste 2021 — Not South American-inspired. Argentine. —</span>
+  </div>
+</div>
+
+<section class="wrap section">
+  <div class="kicker">The sauces</div>
+  <h2>What's on the table</h2>
+  <div class="rows">
+    <div class="p-row">
+      <img src="../assets/jar-chimichurri.jpg" alt="Chimi Churri">
+      <div>
+        <span class="meta">190ml · Medium · Great Taste ★</span>
+        <h3>Chimi Churri</h3>
+        <p>The original family recipe. Parsley, oregano, garlic, chilli, Patagonian salt. The one with the star.</p>
+      </div>
+      <div class="price">£6.95</div>
+      <button class="add">Add to basket</button>
+    </div>
+    <div class="p-row">
+      <img src="../assets/jar-chillichurri.jpg" alt="Chilli Churri">
+      <div>
+        <span class="meta">190ml · Hot</span>
+        <h3>Chilli Churri</h3>
+        <p>The same recipe with the heat turned up. For steak, eggs and anything off the grill.</p>
+      </div>
+      <div class="price">£6.95</div>
+      <button class="add">Add to basket</button>
+    </div>
+    <div class="p-row">
+      <img src="../assets/jar-aubergines.png" alt="Aubergines Escabeche">
+      <div>
+        <span class="meta">Delicatessen</span>
+        <h3>Aubergines Escabeche</h3>
+        <p>Slow-marinated aubergines, ready to serve. A picada staple.</p>
+      </div>
+      <div class="price">£5.50</div>
+      <button class="add">Add to basket</button>
+    </div>
+    <div class="p-row">
+      <img src="../assets/jar-pair.jpg" alt="Gift box">
+      <div>
+        <span class="meta">Two jars · Gift boxed</span>
+        <h3>Chimi + Chilli Gift Box</h3>
+        <p>Both sauces, boxed. The present for the person who cooks over fire.</p>
+      </div>
+      <div class="price">£19.95</div>
+      <button class="add">Add to basket</button>
+    </div>
+  </div>
+</section>
+
+<section class="founder">
+  <div class="wrap founder-grid">
+    <div class="f-photo"><div class="note">Portrait of Betsabe — to shoot</div></div>
+    <div>
+      <div class="kicker">The founder</div>
+      <blockquote>"Growing up in Rosario, food was never just food. Chimichurri was always on the table. When I moved to the UK I couldn't find one that tasted like home — so I made it."</blockquote>
+      <p class="body">Bacanas is a small family business run by Betsabe, an Argentinian mum in Hertfordshire. Every jar follows her family's traditional recipe, made in small batches. Not South American-inspired. Argentine.</p>
+      <div class="sig">
+        <img src="../assets/mark-ink.png" alt="">
+        <div><b>Betsabe &amp; Valentina</b><span>Founders · Familia Bacanas</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sourcing">
+  <div class="wrap section">
+    <div class="kicker">Sourcing</div>
+    <h2>Zero compromise, from the ground up.</h2>
+    <div class="s-grid">
+      <div class="s-card">
+        <img src="../assets/patagonian-salt.jpg" alt="Patagonian sea salt">
+        <div class="where">Patagonia, Argentina</div>
+        <h3>Sea salt</h3>
+        <p>Harvested at the edge of the Atlantic. It seasons without sharpness, so the herbs stay in front.</p>
+      </div>
+      <div class="s-card">
+        <div class="ph">Photograph to shoot</div>
+        <div class="where">Isle of Wight, England</div>
+        <h3>Garlic</h3>
+        <p>British-grown, cured properly, cut by hand. The garlic separates a chimichurri from a marinade.</p>
+      </div>
+      <div class="s-card">
+        <img src="../assets/great-taste.jpeg" alt="Great Taste 2021">
+        <div class="where">Guild of Fine Food</div>
+        <h3>Judged, not claimed</h3>
+        <p>A Great Taste star in 2021 for the original recipe, blind-tasted by chefs, buyers and food writers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap newsletter">
+  <div>
+    <h2>Ten per cent off your first jar</h2>
+    <p>Recipes, market dates and the odd Argentine opinion about how to cook steak.</p>
+  </div>
+  <form class="nl-form" onsubmit="return false;">
+    <input type="email" placeholder="Email address">
+    <button class="btn btn-terra" type="submit">Sign up</button>
+  </form>
+</section>
+
+<footer>
+  <div class="wrap foot-row">
+    <img src="../assets/wordmark-cream.png" alt="Bacanas" style="height:16px; opacity:0.85;">
+    <span>Born in Argentina · Made in the UK · Hertfordshire, England</span>
+    <span>Instagram · Facebook · WhatsApp</span>
+  </div>
+</footer>
+
+<div class="comp-tag">Comp B · Verde <a href="a-market-table.html">See A</a> <a href="c-full-table.html">See C</a></div>
+
+</body>
+</html>

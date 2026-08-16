@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comp C — Full Table · Bacanas</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="../assets/mark-ink.png">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Karla:wght@400;500;700&display=swap');
+
+:root {
+  --paper: #fbf8f1;
+  --cream: #f2ecdd;
+  --ink: #322c23;
+  --soft: #6f6857;
+  --green: #47562b;
+  --terra: #bd5830;
+  --line: #e6ddc8;
+  --serif: "Fraunces", Georgia, serif;
+  --sans: "Karla", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.6; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; margin: 0; }
+.wrap { max-width: 1220px; margin: 0 auto; padding: 0 32px; }
+.btn { display: inline-flex; align-items: center; text-decoration: none; cursor: pointer; font-weight: 700; font-size: 15px; padding: 15px 30px; border-radius: 999px; border: 0; font-family: var(--sans); }
+.btn-terra { background: var(--terra); color: #fff; }
+.btn-terra:hover { background: #a44822; }
+.btn-glass { background: rgba(251,248,241,0.16); color: #fff; border: 1.5px solid rgba(251,248,241,0.65); backdrop-filter: blur(4px); }
+.btn-glass:hover { background: rgba(251,248,241,0.28); }
+.kicker { font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--terra); }
+
+/* hero — full-bleed photograph */
+.hero { position: relative; min-height: 660px; height: 90vh; max-height: 880px; display: flex; flex-direction: column; }
+.hero > .wrap { width: 100%; }
+.hero-bg { position: absolute; inset: 0; overflow: hidden; }
+.hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
+.hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,26,18,0.55) 0%, rgba(30,26,18,0.12) 38%, rgba(30,26,18,0.62) 100%); }
+.hero-nav { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; padding: 24px 0; color: #fff; }
+.hero-nav .links { display: flex; gap: 30px; font-weight: 600; font-size: 15px; }
+.hero-nav .links a { text-decoration: none; text-shadow: 0 1px 8px rgba(0,0,0,0.4); }
+.hero-nav .links a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.hero-body { position: relative; z-index: 2; margin-top: auto; color: #fff; padding-bottom: 120px; }
+.hero-body .eyebrow { font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase; color: #eadfc4; margin-bottom: 18px; text-shadow: 0 1px 8px rgba(0,0,0,0.5); }
+.hero-body h1 { font-size: clamp(48px, 5.4vw, 84px); line-height: 1.0; letter-spacing: -0.015em; max-width: 14ch; text-shadow: 0 2px 24px rgba(0,0,0,0.35); }
+.hero-body h1 em { font-style: italic; }
+.hero-body .lede { font-size: 18px; max-width: 46ch; color: #f0ead9; margin: 22px 0 32px; text-shadow: 0 1px 12px rgba(0,0,0,0.45); }
+
+/* overlapping product shelf */
+.shelf { position: relative; z-index: 3; margin-top: -84px; padding-bottom: 88px; }
+.shelf-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.card { background: #fffdf6; border-radius: 20px; box-shadow: 0 18px 50px rgba(50,44,35,0.14); overflow: hidden; display: flex; flex-direction: column; }
+.card img { height: 210px; width: 100%; object-fit: cover; }
+.card-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
+.card .meta { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green); font-weight: 700; }
+.card h3 { font-size: 22px; }
+.card p { margin: 0; font-size: 14px; color: var(--soft); flex: 1; }
+.card-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 10px; }
+.price { font-family: var(--serif); font-size: 23px; font-weight: 600; }
+.add { background: var(--ink); color: var(--paper); border: 0; border-radius: 999px; padding: 10px 18px; font-weight: 700; font-size: 13.5px; cursor: pointer; }
+.add:hover { background: var(--terra); }
+
+/* story band with inset photo */
+.story { background: var(--cream); }
+.story-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 64px; align-items: center; padding: 88px 0; }
+.story blockquote { font-family: var(--serif); font-style: italic; font-size: clamp(26px, 2.7vw, 37px); line-height: 1.3; margin: 20px 0 26px; }
+.story .body { color: var(--soft); max-width: 54ch; }
+.sig { display: flex; align-items: center; gap: 14px; margin-top: 28px; }
+.sig img { width: 46px; height: 46px; }
+.sig b { font-family: var(--serif); font-size: 19px; display: block; }
+.sig span { font-size: 13px; color: var(--soft); }
+.story-photo { position: relative; }
+.story-photo .frame { border-radius: 50% 50% 24px 24px / 38% 38% 24px 24px; background: #ddd3b8; min-height: 520px; position: relative; overflow: hidden; }
+.story-photo .note { position: absolute; inset: 24px; border: 2px dashed #b6aa83; border-radius: 40% 40% 18px 18px / 30% 30% 18px 18px; display: flex; align-items: flex-end; justify-content: center; padding: 22px; font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: #8f835d; text-align: center; }
+
+/* sourcing photo strip */
+.sourcing { padding: 88px 0; }
+.s-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 40px; }
+.s-item { border-radius: 20px; overflow: hidden; border: 1px solid var(--line); background: #fffdf6; }
+.s-item .art { height: 170px; display: flex; align-items: center; justify-content: center; background: var(--cream); }
+.s-item .art img { max-height: 120px; width: auto; }
+.s-item .art.ph { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #a4936c; border-bottom: 0; }
+.s-item .txt { padding: 22px 24px 26px; }
+.s-item .where { font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--terra); font-weight: 700; margin-bottom: 8px; }
+.s-item h3 { font-size: 22px; margin-bottom: 8px; }
+.s-item p { margin: 0; font-size: 14.5px; color: var(--soft); }
+
+/* full-width food moment */
+.moment { position: relative; height: 420px; overflow: hidden; }
+.moment img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+.moment .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 32px; color: #fff; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; background: linear-gradient(180deg, transparent, rgba(30,26,18,0.65)); text-align: center; }
+
+/* newsletter + footer */
+.newsletter { text-align: center; padding: 84px 0; }
+.newsletter h2 { font-size: 36px; }
+.newsletter p { color: var(--soft); margin: 12px auto 28px; max-width: 46ch; }
+.nl-form { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.nl-form input { border: 2px solid #d8cdae; background: #fffdf6; border-radius: 999px; padding: 14px 24px; font-family: var(--sans); font-size: 15px; min-width: 300px; }
+footer { background: var(--ink); color: #b6b0a0; font-size: 14px; padding: 40px 0; }
+.foot-row { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: center; }
+
+.comp-tag { position: fixed; right: 18px; bottom: 18px; z-index: 99; background: var(--ink); color: var(--paper); border-radius: 999px; padding: 10px 18px; font-size: 13px; font-weight: 700; display: flex; gap: 14px; align-items: center; }
+.comp-tag a { color: #cfc6ae; text-decoration: none; }
+.comp-tag a:hover { color: #fff; }
+
+@media (max-width: 900px) {
+  .shelf-cards { grid-template-columns: 1fr 1fr; }
+  .story-grid { grid-template-columns: 1fr; }
+  .s-grid { grid-template-columns: 1fr; }
+  .hero-nav .links { display: none; }
+  .hero-body { padding-bottom: 130px; }
+}
+@media (max-width: 600px) { .shelf-cards { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-bg"><img src="../assets/jar-pair.jpg" alt="Both Bacanas jars on slate with garlic, parsley, chillies and Patagonian salt"></div>
+  <div class="wrap hero-nav">
+    <a href="#" style="display:flex; align-items:center; gap:14px;">
+      <img src="../assets/mark-cream.png" alt="" style="height:42px; width:42px;">
+      <img src="../assets/wordmark-cream.png" alt="Bacanas" style="height:15px; width:auto;">
+    </a>
+    <div class="links"><a href="#">Shop</a><a href="#">Our Story</a><a href="#">Recipes</a><a href="#">Wholesale</a><a href="#">Contact</a></div>
+    <a class="btn btn-glass" style="padding:11px 20px; font-size:14px;" href="#">Basket (0)</a>
+  </div>
+  <div class="wrap hero-body">
+    <div class="eyebrow">Est. Rosario, Argentina · Made in Hertfordshire</div>
+    <h1>Chimichurri, <em>as it's meant</em> to taste.</h1>
+    <p class="lede">A family recipe from Betsabe's Sunday asados, made in small batches with Patagonian sea salt, Isle of Wight garlic and nothing artificial. Great Taste 2021.</p>
+    <div style="display:flex; gap:14px; flex-wrap:wrap;">
+      <a class="btn btn-terra" href="#">Shop the sauces</a>
+      <a class="btn btn-glass" href="#">Meet Betsabe</a>
+    </div>
+  </div>
+</header>
+
+<section class="wrap shelf">
+  <div class="shelf-cards">
+    <div class="card">
+      <img src="../assets/jar-chimichurri.jpg" alt="Chimi Churri">
+      <div class="card-body">
+        <div class="meta">190ml · Medium · ★ 2021</div>
+        <h3>Chimi Churri</h3>
+        <p>The original family recipe, with the Great Taste star.</p>
+        <div class="card-foot"><span class="price">£6.95</span><button class="add">Add to basket</button></div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../assets/jar-chillichurri.jpg" alt="Chilli Churri">
+      <div class="card-body">
+        <div class="meta">190ml · Hot</div>
+        <h3>Chilli Churri</h3>
+        <p>The heat turned up. For steak, eggs and the grill.</p>
+        <div class="card-foot"><span class="price">£6.95</span><button class="add">Add to basket</button></div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../assets/jar-aubergines.png" alt="Aubergines Escabeche">
+      <div class="card-body">
+        <div class="meta">Delicatessen</div>
+        <h3>Aubergines Escabeche</h3>
+        <p>Slow-marinated, ready to serve. A picada staple.</p>
+        <div class="card-foot"><span class="price">£5.50</span><button class="add">Add to basket</button></div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../assets/jar-pair.jpg" alt="Gift box">
+      <div class="card-body">
+        <div class="meta">Two jars · Gift boxed</div>
+        <h3>Chimi + Chilli Gift Box</h3>
+        <p>Both sauces, boxed. For the fire-cook in your life.</p>
+        <div class="card-foot"><span class="price">£19.95</span><button class="add">Add to basket</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story">
+  <div class="wrap story-grid">
+    <div>
+      <div class="kicker">The founder</div>
+      <blockquote>"Growing up in Rosario, food was never just food. Chimichurri was always on the table. When I moved to the UK I couldn't find one that tasted like home — so I made it."</blockquote>
+      <p class="body">Bacanas is a small family business run by Betsabe, an Argentinian mum in Hertfordshire. Every jar follows her family's traditional recipe, made in small batches. Not South American-inspired. Argentine.</p>
+      <div class="sig">
+        <img src="../assets/mark-ink.png" alt="">
+        <div><b>Betsabe &amp; Valentina</b><span>Founders · Familia Bacanas</span></div>
+      </div>
+    </div>
+    <div class="story-photo">
+      <div class="frame"><div class="note">Portrait of Betsabe — to shoot<br>full height, jar in frame</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sourcing">
+  <div class="kicker">Sourcing</div>
+  <h2 style="font-size:42px; margin-top:10px; max-width:22ch;">Zero compromise, from the ground up.</h2>
+  <div class="s-grid">
+    <div class="s-item">
+      <div class="art"><img src="../assets/patagonian-salt.jpg" alt="Patagonian sea salt"></div>
+      <div class="txt">
+        <div class="where">Patagonia, Argentina</div>
+        <h3>Sea salt</h3>
+        <p>Harvested at the edge of the Atlantic. It seasons without sharpness, so the herbs stay in front.</p>
+      </div>
+    </div>
+    <div class="s-item">
+      <div class="art ph">Photograph to shoot</div>
+      <div class="txt">
+        <div class="where">Isle of Wight, England</div>
+        <h3>Garlic</h3>
+        <p>British-grown, cured properly, cut by hand. The garlic separates a chimichurri from a marinade.</p>
+      </div>
+    </div>
+    <div class="s-item">
+      <div class="art"><img src="../assets/great-taste.jpeg" alt="Great Taste 2021"></div>
+      <div class="txt">
+        <div class="where">Guild of Fine Food</div>
+        <h3>Judged, not claimed</h3>
+        <p>A Great Taste star in 2021, blind-tasted by chefs, buyers and food writers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="moment">
+  <img src="../assets/jar-chillichurri.jpg" alt="Chilli Churri with chillies and garlic on slate">
+  <div class="cap">Six ingredients. Two of them named on the label.</div>
+</div>
+
+<section class="wrap newsletter">
+  <h2>Ten per cent off your first jar</h2>
+  <p>Recipes, market dates and the odd Argentine opinion about how to cook steak.</p>
+  <form class="nl-form" onsubmit="return false;">
+    <input type="email" placeholder="Email address">
+    <button class="btn btn-terra" type="submit">Sign up</button>
+  </form>
+</section>
+
+<footer>
+  <div class="wrap foot-row">
+    <img src="../assets/wordmark-cream.png" alt="Bacanas" style="height:16px; opacity:0.85;">
+    <span>Born in Argentina · Made in the UK · Hertfordshire, England</span>
+    <span>Instagram · Facebook · WhatsApp</span>
+  </div>
+</footer>
+
+<div class="comp-tag">Comp C · Full Table <a href="a-market-table.html">See A</a> <a href="b-verde.html">See B</a></div>
+
+</body>
+</html>
